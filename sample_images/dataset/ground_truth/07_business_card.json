@@ -1,0 +1,193 @@
+{
+  "image": "images/07_business_card.png",
+  "title": "名刺（写真風の背景）",
+  "scale": 2,
+  "width": 1400,
+  "height": 808,
+  "difficulty_notes": "",
+  "items": [
+    {
+      "text": "KOMOREBI DESIGN",
+      "category": "organization",
+      "tags": [
+        "英大文字社名"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          160,
+          154,
+          350,
+          34
+        ]
+      ],
+      "id": "07_business_card#1",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "株式会社コモレビデザイン",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          160,
+          196,
+          288,
+          34
+        ]
+      ],
+      "id": "07_business_card#2",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "高木 遥",
+      "category": "person",
+      "tags": [
+        "大きい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          160,
+          315,
+          229,
+          88
+        ]
+      ],
+      "id": "07_business_card#3",
+      "category_ja": "人名"
+    },
+    {
+      "text": "Haruka Takagi",
+      "category": "person",
+      "tags": [
+        "ローマ字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          160,
+          409,
+          191,
+          34
+        ]
+      ],
+      "id": "07_business_card#4",
+      "category_ja": "人名"
+    },
+    {
+      "text": "〒153-0061",
+      "category": "postal",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          160,
+          486,
+          126,
+          34
+        ]
+      ],
+      "id": "07_business_card#5",
+      "category_ja": "郵便番号"
+    },
+    {
+      "text": "東京都目黒区中目黒1-4-22 2F",
+      "category": "address",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          291,
+          486,
+          318,
+          34
+        ]
+      ],
+      "id": "07_business_card#6",
+      "category_ja": "住所"
+    },
+    {
+      "text": "03-6804-1129",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          180,
+          529,
+          150,
+          34
+        ]
+      ],
+      "id": "07_business_card#7",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "090-7215-3348",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          379,
+          529,
+          163,
+          34
+        ]
+      ],
+      "id": "07_business_card#8",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "takagi@komorebi.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          160,
+          572,
+          330,
+          34
+        ]
+      ],
+      "id": "07_business_card#9",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "komorebi.example.jp",
+      "category": "url_ip",
+      "tags": [
+        "スキームなしURL"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          160,
+          615,
+          239,
+          34
+        ]
+      ],
+      "id": "07_business_card#10",
+      "category_ja": "URL・IPアドレス"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "アートディレクター",
+      "reason": "役職",
+      "boxes": [
+        [
+          160,
+          275,
+          212,
+          34
+        ]
+      ],
+      "id": "07_business_card#n1"
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "image": "images/05_crm_detail_dark.png",
+  "title": "取引先の詳細画面（ダークモード・カタカナ名）",
+  "scale": 2,
+  "width": 1800,
+  "height": 798,
+  "difficulty_notes": "",
+  "items": [
+    {
+      "text": "ノースフィールド・テクノロジーズ株式会社",
+      "category": "organization",
+      "tags": [
+        "長いカタカナ社名"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          88,
+          82,
+          793,
+          58
+        ]
+      ],
+      "id": "05_crm_detail_dark#1",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "エマ・ジョンソン",
+      "category": "person",
+      "tags": [
+        "カタカナ外国人名"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          368,
+          174,
+          224,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#2",
+      "category_ja": "人名"
+    },
+    {
+      "text": "emma.johnson@northfield-tech.example.com",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          368,
+          296,
+          603,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#3",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "06-6345-1208",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          368,
+          356,
+          175,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#4",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "〒530-0001",
+      "category": "postal",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          368,
+          417,
+          147,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#5",
+      "category_ja": "郵便番号"
+    },
+    {
+      "text": "大阪府大阪市北区梅田3-1-3 ノースゲートビル12F",
+      "category": "address",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          521,
+          417,
+          621,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#6",
+      "category_ja": "住所"
+    },
+    {
+      "text": "藤田 翔",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          368,
+          478,
+          90,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#7",
+      "category_ja": "人名"
+    },
+    {
+      "text": "藤田",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          195,
+          629,
+          56,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#8",
+      "category_ja": "人名"
+    },
+    {
+      "text": "ジョンソン",
+      "category": "person",
+      "tags": [
+        "姓のみ",
+        "カタカナ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          279,
+          629,
+          140,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#9",
+      "category_ja": "人名"
+    },
+    {
+      "text": "藤田",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          195,
+          674,
+          56,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#10",
+      "category_ja": "人名"
+    },
+    {
+      "text": "サクラ物産",
+      "category": "organization",
+      "tags": [
+        "法人格なし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          391,
+          674,
+          140,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#11",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "松本",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          531,
+          674,
+          56,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#12",
+      "category_ja": "人名"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "取引先責任者",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          88,
+          174,
+          168,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#n1"
+    },
+    {
+      "text": "役職",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          88,
+          235,
+          56,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#n2"
+    },
+    {
+      "text": "調達部 マネージャー",
+      "reason": "役職",
+      "boxes": [
+        [
+          368,
+          235,
+          256,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#n3"
+    },
+    {
+      "text": "メール",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          88,
+          296,
+          84,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#n4"
+    },
+    {
+      "text": "直通",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          88,
+          356,
+          56,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#n5"
+    },
+    {
+      "text": "住所",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          88,
+          417,
+          56,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#n6"
+    },
+    {
+      "text": "担当営業",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          88,
+          478,
+          112,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#n7"
+    },
+    {
+      "text": "活動履歴",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          88,
+          585,
+          112,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#n8"
+    },
+    {
+      "text": "12/10",
+      "reason": "日付",
+      "boxes": [
+        [
+          116,
+          629,
+          73,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#n9"
+    },
+    {
+      "text": "12/03",
+      "reason": "日付",
+      "boxes": [
+        [
+          116,
+          674,
+          73,
+          40
+        ]
+      ],
+      "id": "05_crm_detail_dark#n10"
+    }
+  ]
+}

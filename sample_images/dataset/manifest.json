@@ -1,0 +1,177 @@
+[
+  {
+    "id": "01_mail_inbox",
+    "title": "メーラー（受信一覧＋本文、署名つき）",
+    "scale": 2,
+    "items": 20,
+    "negatives": 9
+  },
+  {
+    "id": "02_mail_thread_quoted",
+    "title": "返信メール（引用・英語署名・敬称の揺れ）",
+    "scale": 1,
+    "items": 15,
+    "negatives": 1
+  },
+  {
+    "id": "03_chat_slack",
+    "title": "ビジネスチャット（表示名・メンション・文中の電話/パスワード）",
+    "scale": 2,
+    "items": 13,
+    "negatives": 6
+  },
+  {
+    "id": "04_crm_list_small",
+    "title": "顧客管理の一覧表（12px・表形式）",
+    "scale": 1,
+    "items": 48,
+    "negatives": 17
+  },
+  {
+    "id": "05_crm_detail_dark",
+    "title": "取引先の詳細画面（ダークモード・カタカナ名）",
+    "scale": 2,
+    "items": 12,
+    "negatives": 10
+  },
+  {
+    "id": "06_invoice",
+    "title": "請求書（明朝体・口座情報つき）",
+    "scale": 2,
+    "items": 9,
+    "negatives": 13
+  },
+  {
+    "id": "07_business_card",
+    "title": "名刺（写真風の背景）",
+    "scale": 2,
+    "items": 10,
+    "negatives": 1
+  },
+  {
+    "id": "08_spreadsheet",
+    "title": "表計算（社員名簿・セルで切れた文字）",
+    "scale": 1,
+    "items": 19,
+    "negatives": 32
+  },
+  {
+    "id": "09_terminal_env",
+    "title": "ターミナル（.env・接続文字列・JWT）",
+    "scale": 2,
+    "items": 10,
+    "negatives": 5
+  },
+  {
+    "id": "10_credentials_doc",
+    "title": "社内手順書（初期パスワード・認証コード）",
+    "scale": 1,
+    "items": 6,
+    "negatives": 11
+  },
+  {
+    "id": "11_meeting_minutes",
+    "title": "議事録（敬称なし・役職つき・略称）",
+    "scale": 2,
+    "items": 13,
+    "negatives": 4
+  },
+  {
+    "id": "12_calendar_invite",
+    "title": "カレンダーの予定（会議URL・パスコード・参加者）",
+    "scale": 2,
+    "items": 9,
+    "negatives": 3
+  },
+  {
+    "id": "13_web_form",
+    "title": "入力済みのWebフォーム（項目名は隠さない）",
+    "scale": 1,
+    "items": 9,
+    "negatives": 12
+  },
+  {
+    "id": "14_shipping_label",
+    "title": "宅配便の伝票（縦書き風の配置・小さい文字）",
+    "scale": 2,
+    "items": 9,
+    "negatives": 5
+  },
+  {
+    "id": "15_support_ticket_log",
+    "title": "問い合わせチケット＋サーバーログ（等幅・密）",
+    "scale": 1,
+    "items": 17,
+    "negatives": 23
+  },
+  {
+    "id": "16_english_crm",
+    "title": "英語UIのCRM（英語表記の住所・電話）",
+    "scale": 2,
+    "items": 8,
+    "negatives": 11
+  },
+  {
+    "id": "17_audit_log_dense",
+    "title": "監査ログ（10.5px・密集・等倍）",
+    "scale": 1,
+    "items": 32,
+    "negatives": 33
+  },
+  {
+    "id": "18_low_contrast",
+    "title": "薄い文字（無効化された入力欄・プレースホルダー風）",
+    "scale": 1,
+    "items": 4,
+    "negatives": 5
+  },
+  {
+    "id": "19_zenkaku_phone_formats",
+    "title": "全角数字・さまざまな電話番号の書き方",
+    "scale": 2,
+    "items": 10,
+    "negatives": 3
+  },
+  {
+    "id": "20_narrow_wrap",
+    "title": "幅の狭い吹き出し（URL・住所・メールが折り返す）",
+    "scale": 2,
+    "items": 4,
+    "negatives": 0
+  },
+  {
+    "id": "21_name_variants",
+    "title": "週報（同じ人の表記ゆれ）",
+    "scale": 1,
+    "items": 9,
+    "negatives": 1
+  },
+  {
+    "id": "22_negatives_heavy",
+    "title": "隠すべきでない文字が多い画面（誤検出の確認）",
+    "scale": 2,
+    "items": 2,
+    "negatives": 14
+  },
+  {
+    "id": "23_notifications",
+    "title": "デスクトップの通知バナー",
+    "scale": 2,
+    "items": 5,
+    "negatives": 4
+  },
+  {
+    "id": "24_long_member_list",
+    "title": "縦に長い会員一覧（スクロール撮影を想定・120行）",
+    "scale": 1,
+    "items": 360,
+    "negatives": 246
+  },
+  {
+    "id": "25_contract_pdf_like",
+    "title": "契約書（PDF風・明朝体・甲乙）",
+    "scale": 2,
+    "items": 7,
+    "negatives": 6
+  }
+]

@@ -1,0 +1,149 @@
+{
+  "image": "images/18_low_contrast.png",
+  "title": "薄い文字（無効化された入力欄・プレースホルダー風）",
+  "scale": 1,
+  "width": 800,
+  "height": 320,
+  "difficulty_notes": "文字色 #b8b8b8 / 背景 #f6f6f6",
+  "items": [
+    {
+      "text": "岡田 直樹",
+      "category": "person",
+      "tags": [
+        "低コントラスト"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          43,
+          113,
+          59,
+          20
+        ]
+      ],
+      "id": "18_low_contrast#1",
+      "category_ja": "人名"
+    },
+    {
+      "text": "有限会社みどり製作所",
+      "category": "organization",
+      "tags": [
+        "低コントラスト"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          43,
+          184,
+          140,
+          20
+        ]
+      ],
+      "id": "18_low_contrast#2",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "048-771-2034",
+      "category": "phone",
+      "tags": [
+        "低コントラスト"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          43,
+          255,
+          87,
+          20
+        ]
+      ],
+      "id": "18_low_contrast#3",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "m.saito@midori-ss.example.jp",
+      "category": "email",
+      "tags": [
+        "低コントラスト"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          142,
+          255,
+          199,
+          20
+        ]
+      ],
+      "id": "18_low_contrast#4",
+      "category_ja": "メールアドレス"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "案件情報の編集",
+      "reason": "見出し",
+      "boxes": [
+        [
+          32,
+          41,
+          115,
+          24
+        ]
+      ],
+      "id": "18_low_contrast#n1"
+    },
+    {
+      "text": "前回の担当者（編集不可）",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          32,
+          86,
+          144,
+          17
+        ]
+      ],
+      "id": "18_low_contrast#n2"
+    },
+    {
+      "text": "請求先",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          32,
+          157,
+          36,
+          17
+        ]
+      ],
+      "id": "18_low_contrast#n3"
+    },
+    {
+      "text": "連絡先",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          32,
+          228,
+          36,
+          17
+        ]
+      ],
+      "id": "18_low_contrast#n4"
+    },
+    {
+      "text": "社外秘",
+      "reason": "透かし",
+      "boxes": [
+        [
+          640,
+          23,
+          120,
+          58
+        ]
+      ],
+      "id": "18_low_contrast#n5"
+    }
+  ]
+}

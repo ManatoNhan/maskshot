@@ -1,0 +1,485 @@
+{
+  "items" : [
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "高梨 美咲",
+      "width" : 50.6,
+      "x" : 210.7,
+      "y" : 148.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "みどり物産株式会社",
+      "width" : 106.6,
+      "x" : 340.9,
+      "y" : 148.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "大阪府堺市堺区南瓦町9-3",
+      "width" : 142.7,
+      "x" : 560.5,
+      "y" : 148.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "072-555-0101",
+      "width" : 84.7,
+      "x" : 850.9,
+      "y" : 148.5
+    },
+    {
+      "category" : "email",
+      "height" : 9.3,
+      "text" : "takanashi@midori.example.com",
+      "width" : 164.1,
+      "x" : 990.3,
+      "y" : 148.1
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "渡会 健太",
+      "width" : 50.7,
+      "x" : 210.5,
+      "y" : 194.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "(有)中村工務店",
+      "width" : 81.2,
+      "x" : 341.5,
+      "y" : 194.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "岐阜県高山市花岡町9-18",
+      "width" : 136.5,
+      "x" : 560.9,
+      "y" : 194.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "0577-55-0102",
+      "width" : 87.3,
+      "x" : 850.9,
+      "y" : 194.5
+    },
+    {
+      "category" : "email",
+      "height" : 9.3,
+      "text" : "k.watarai@example.com",
+      "width" : 124.1,
+      "x" : 990.9,
+      "y" : 194.1
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "Emily Carter",
+      "width" : 72.5,
+      "x" : 211.2,
+      "y" : 240.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "Northwind Logistics LLC",
+      "width" : 145.4,
+      "x" : 341.2,
+      "y" : 240.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "東京都港区芝浦9-1-5 青空ビル4F",
+      "width" : 187.8,
+      "x" : 560.3,
+      "y" : 240.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "03-5550-0103",
+      "width" : 88.9,
+      "x" : 850.9,
+      "y" : 240.5
+    },
+    {
+      "category" : "email",
+      "height" : 9.3,
+      "text" : "emily@northwind.example.com",
+      "width" : 161,
+      "x" : 990.6,
+      "y" : 240.1
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "朝比奈 涼",
+      "width" : 50.4,
+      "x" : 210.7,
+      "y" : 286.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "オリオン製作所",
+      "width" : 82.7,
+      "x" : 340.8,
+      "y" : 286.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "愛知県豊田市西町9-60",
+      "width" : 126.8,
+      "x" : 560.6,
+      "y" : 286.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "0565-55-0104",
+      "width" : 89.2,
+      "x" : 850.9,
+      "y" : 286.5
+    },
+    {
+      "category" : "email",
+      "height" : 9.3,
+      "text" : "asahina@orion.example.jp",
+      "width" : 135.4,
+      "x" : 990.5,
+      "y" : 286.1
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "星野 ひかり",
+      "width" : 60.5,
+      "x" : 210.6,
+      "y" : 332.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "さくらんぼ不動産",
+      "width" : 93.6,
+      "x" : 341.7,
+      "y" : 332.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "山形県天童市老野森9-1-1",
+      "width" : 139.1,
+      "x" : 561.2,
+      "y" : 332.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "023-555-0105",
+      "width" : 88.5,
+      "x" : 850.9,
+      "y" : 332.5
+    },
+    {
+      "category" : "email",
+      "height" : 9.3,
+      "text" : "hoshino@example.net",
+      "width" : 113.9,
+      "x" : 990.9,
+      "y" : 332.1
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "イ・ジウ",
+      "width" : 45.7,
+      "x" : 210.8,
+      "y" : 378.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "Kumo Labs",
+      "width" : 65.2,
+      "x" : 341.2,
+      "y" : 378.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "福岡県福岡市中央区天神9-8-1",
+      "width" : 166.4,
+      "x" : 560.2,
+      "y" : 378.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "092-555-0106",
+      "width" : 88.9,
+      "x" : 850.9,
+      "y" : 378.5
+    },
+    {
+      "category" : "email",
+      "height" : 9.3,
+      "text" : "jiwoo@kumolabs.example.com",
+      "width" : 159.2,
+      "x" : 989.9,
+      "y" : 378.1
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "二階堂 蓮",
+      "width" : 50.4,
+      "x" : 210.8,
+      "y" : 424.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "東雲ガス",
+      "width" : 46.6,
+      "x" : 340.3,
+      "y" : 424.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "北海道札幌市中央区北1条西9丁目",
+      "width" : 186.2,
+      "x" : 560.5,
+      "y" : 424.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "011-555-0107",
+      "width" : 83.8,
+      "x" : 850.9,
+      "y" : 424.5
+    },
+    {
+      "category" : "email",
+      "height" : 9.3,
+      "text" : "nikaido@example.co.jp",
+      "width" : 118.5,
+      "x" : 990.9,
+      "y" : 424.1
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "Tanaka, Misaki",
+      "width" : 86.8,
+      "x" : 210.6,
+      "y" : 470.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "桜坂メディカル",
+      "width" : 83.1,
+      "x" : 340.3,
+      "y" : 470.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "広島県広島市中区基町9-10",
+      "width" : 148.8,
+      "x" : 560.4,
+      "y" : 470.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "082-555-0108",
+      "width" : 88.9,
+      "x" : 850.9,
+      "y" : 470.5
+    },
+    {
+      "category" : "email",
+      "height" : 9.3,
+      "text" : "m.tanaka@example.com",
+      "width" : 125.2,
+      "x" : 990.9,
+      "y" : 470.1
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "五十嵐 翔",
+      "width" : 50,
+      "x" : 210.6,
+      "y" : 516.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "株式会社トライデントテック",
+      "width" : 153.8,
+      "x" : 340.4,
+      "y" : 516.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "宮城県仙台市青葉区国分町9-7-1",
+      "width" : 176.8,
+      "x" : 561,
+      "y" : 516.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "022-555-0109",
+      "width" : 88.4,
+      "x" : 850.9,
+      "y" : 516.5
+    },
+    {
+      "category" : "email",
+      "height" : 9.3,
+      "text" : "igarashi@example.com",
+      "width" : 119,
+      "x" : 990.7,
+      "y" : 516.1
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "suzuki kenji",
+      "width" : 68.7,
+      "x" : 210.7,
+      "y" : 562.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "ブルーリーフ",
+      "width" : 69,
+      "x" : 341.4,
+      "y" : 562.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "沖縄県那覇市泉崎9-1-1",
+      "width" : 127.8,
+      "x" : 560.5,
+      "y" : 562.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "098-555-0110",
+      "width" : 87,
+      "x" : 850.9,
+      "y" : 562.5
+    },
+    {
+      "category" : "email",
+      "height" : 9.3,
+      "text" : "ksuzuki@blueleaf.example.com",
+      "width" : 161.4,
+      "x" : 990.9,
+      "y" : 562.1
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "南雲 さやか",
+      "width" : 62.4,
+      "x" : 210.7,
+      "y" : 608.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "学校法人ひなた学園",
+      "width" : 106.4,
+      "x" : 340.8,
+      "y" : 608.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "長野県松本市丸の内9-7",
+      "width" : 130,
+      "x" : 560.6,
+      "y" : 608.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "0263-55-0111",
+      "width" : 83.8,
+      "x" : 850.9,
+      "y" : 608.5
+    },
+    {
+      "category" : "email",
+      "height" : 9.3,
+      "text" : "nagumo@hinata.example.jp",
+      "width" : 142.5,
+      "x" : 990.9,
+      "y" : 608.1
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "鮫島",
+      "width" : 22.8,
+      "x" : 210.4,
+      "y" : 654.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "ノースフィールド",
+      "width" : 93.3,
+      "x" : 341.6,
+      "y" : 654.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "新潟県新潟市中央区学校町通9番町",
+      "width" : 190.7,
+      "x" : 560.4,
+      "y" : 654.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "025-555-0112",
+      "width" : 85.9,
+      "x" : 850.9,
+      "y" : 654.5
+    },
+    {
+      "category" : "email",
+      "height" : 9.3,
+      "text" : "samejima@example.org",
+      "width" : 122.2,
+      "x" : 990.6,
+      "y" : 654.1
+    }
+  ],
+  "title" : "顧客一覧の管理画面風"
+}

@@ -1,0 +1,753 @@
+{
+  "image": "images/08_spreadsheet.png",
+  "title": "表計算（社員名簿・セルで切れた文字）",
+  "scale": 1,
+  "width": 1200,
+  "height": 238,
+  "difficulty_notes": "7行目は表示が途中で切れている（『…』まで含めて画面に見えている文字列が正解）",
+  "items": [
+    {
+      "text": "石井 拓也",
+      "category": "person",
+      "tags": [
+        "数式バー"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          33,
+          7,
+          56,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#1",
+      "category_ja": "人名"
+    },
+    {
+      "text": "石井 拓也",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          49,
+          87,
+          56,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#2",
+      "category_ja": "人名"
+    },
+    {
+      "text": "イシイ タクヤ",
+      "category": "person",
+      "tags": [
+        "カタカナ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          199,
+          87,
+          67,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#3",
+      "category_ja": "人名"
+    },
+    {
+      "text": "t.ishii@ex-corp.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          499,
+          87,
+          160,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#4",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "大野 さくら",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          49,
+          113,
+          59,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#5",
+      "category_ja": "人名"
+    },
+    {
+      "text": "オオノ サクラ",
+      "category": "person",
+      "tags": [
+        "カタカナ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          199,
+          113,
+          69,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#6",
+      "category_ja": "人名"
+    },
+    {
+      "text": "s.ohno@ex-corp.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          499,
+          113,
+          168,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#7",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "Chen Wei",
+      "category": "person",
+      "tags": [
+        "ローマ字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          49,
+          139,
+          59,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#8",
+      "category_ja": "人名"
+    },
+    {
+      "text": "チェン ウェイ",
+      "category": "person",
+      "tags": [
+        "カタカナ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          199,
+          139,
+          67,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#9",
+      "category_ja": "人名"
+    },
+    {
+      "text": "w.chen@ex-corp.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          499,
+          139,
+          171,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#10",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "森 一郎",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          49,
+          165,
+          43,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#11",
+      "category_ja": "人名"
+    },
+    {
+      "text": "モリ イチロウ",
+      "category": "person",
+      "tags": [
+        "カタカナ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          199,
+          165,
+          69,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#12",
+      "category_ja": "人名"
+    },
+    {
+      "text": "i.mori@ex-corp.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          499,
+          165,
+          162,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#13",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "長谷川 美穂",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          49,
+          191,
+          69,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#14",
+      "category_ja": "人名"
+    },
+    {
+      "text": "ハセガワ ミホ",
+      "category": "person",
+      "tags": [
+        "カタカナ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          199,
+          191,
+          73,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#15",
+      "category_ja": "人名"
+    },
+    {
+      "text": "m.hasegawa@ex-corp.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          499,
+          191,
+          202,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#16",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "小田切 謙…",
+      "category": "person",
+      "tags": [
+        "途中で切れた"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          49,
+          216,
+          69,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#17",
+      "category_ja": "人名"
+    },
+    {
+      "text": "オダギリ ケ…",
+      "category": "person",
+      "tags": [
+        "カタカナ",
+        "途中で切れた"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          199,
+          216,
+          73,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#18",
+      "category_ja": "人名"
+    },
+    {
+      "text": "k.odagiri@ex-co…",
+      "category": "email",
+      "tags": [
+        "途中で切れた"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          499,
+          216,
+          110,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#19",
+      "category_ja": "メールアドレス"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "A",
+      "reason": "列記号",
+      "boxes": [
+        [
+          111,
+          36,
+          8,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n1"
+    },
+    {
+      "text": "B",
+      "reason": "列記号",
+      "boxes": [
+        [
+          261,
+          36,
+          9,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n2"
+    },
+    {
+      "text": "C",
+      "reason": "列記号",
+      "boxes": [
+        [
+          411,
+          36,
+          9,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n3"
+    },
+    {
+      "text": "D",
+      "reason": "列記号",
+      "boxes": [
+        [
+          595,
+          36,
+          10,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n4"
+    },
+    {
+      "text": "E",
+      "reason": "列記号",
+      "boxes": [
+        [
+          781,
+          36,
+          8,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n5"
+    },
+    {
+      "text": "F",
+      "reason": "列記号",
+      "boxes": [
+        [
+          931,
+          36,
+          7,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n6"
+    },
+    {
+      "text": "1",
+      "reason": "行番号",
+      "boxes": [
+        [
+          16,
+          62,
+          8,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n7"
+    },
+    {
+      "text": "氏名",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          49,
+          62,
+          26,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n8"
+    },
+    {
+      "text": "フリガナ",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          199,
+          62,
+          44,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n9"
+    },
+    {
+      "text": "所属",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          349,
+          62,
+          26,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n10"
+    },
+    {
+      "text": "メール",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          499,
+          62,
+          35,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n11"
+    },
+    {
+      "text": "入社日",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          718,
+          62,
+          39,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n12"
+    },
+    {
+      "text": "備考",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          868,
+          62,
+          26,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n13"
+    },
+    {
+      "text": "2",
+      "reason": "行番号",
+      "boxes": [
+        [
+          16,
+          87,
+          8,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n14"
+    },
+    {
+      "text": "営業1課",
+      "reason": "部署名",
+      "boxes": [
+        [
+          349,
+          87,
+          47,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n15"
+    },
+    {
+      "text": "2019/04/01",
+      "reason": "日付",
+      "boxes": [
+        [
+          718,
+          87,
+          79,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n16"
+    },
+    {
+      "text": "3",
+      "reason": "行番号",
+      "boxes": [
+        [
+          16,
+          113,
+          8,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n17"
+    },
+    {
+      "text": "営業1課",
+      "reason": "部署名",
+      "boxes": [
+        [
+          349,
+          113,
+          47,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n18"
+    },
+    {
+      "text": "2021/10/01",
+      "reason": "日付",
+      "boxes": [
+        [
+          718,
+          113,
+          79,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n19"
+    },
+    {
+      "text": "産休明け",
+      "reason": "メモ",
+      "boxes": [
+        [
+          868,
+          113,
+          51,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n20"
+    },
+    {
+      "text": "4",
+      "reason": "行番号",
+      "boxes": [
+        [
+          16,
+          139,
+          8,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n21"
+    },
+    {
+      "text": "開発部",
+      "reason": "部署名",
+      "boxes": [
+        [
+          349,
+          139,
+          39,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n22"
+    },
+    {
+      "text": "2022/04/01",
+      "reason": "日付",
+      "boxes": [
+        [
+          718,
+          139,
+          79,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n23"
+    },
+    {
+      "text": "5",
+      "reason": "行番号",
+      "boxes": [
+        [
+          16,
+          165,
+          8,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n24"
+    },
+    {
+      "text": "総務部",
+      "reason": "部署名",
+      "boxes": [
+        [
+          349,
+          165,
+          39,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n25"
+    },
+    {
+      "text": "2015/04/01",
+      "reason": "日付",
+      "boxes": [
+        [
+          718,
+          165,
+          79,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n26"
+    },
+    {
+      "text": "6",
+      "reason": "行番号",
+      "boxes": [
+        [
+          16,
+          191,
+          8,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n27"
+    },
+    {
+      "text": "経理部",
+      "reason": "部署名",
+      "boxes": [
+        [
+          349,
+          191,
+          39,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n28"
+    },
+    {
+      "text": "2018/07/01",
+      "reason": "日付",
+      "boxes": [
+        [
+          718,
+          191,
+          79,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n29"
+    },
+    {
+      "text": "7",
+      "reason": "行番号",
+      "boxes": [
+        [
+          16,
+          216,
+          8,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n30"
+    },
+    {
+      "text": "開発部",
+      "reason": "部署名",
+      "boxes": [
+        [
+          349,
+          216,
+          39,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n31"
+    },
+    {
+      "text": "2023/01/10",
+      "reason": "日付",
+      "boxes": [
+        [
+          718,
+          216,
+          79,
+          13
+        ]
+      ],
+      "id": "08_spreadsheet#n32"
+    }
+  ]
+}

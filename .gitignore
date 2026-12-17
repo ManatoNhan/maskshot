@@ -1,0 +1,9 @@
+.build/
+build/
+*.xcodeproj
+.DS_Store
+.swiftpm/
+# 評価の出力（scripts/evaluate.sh dataset で作り直せる）
+sample_images/predictions*/
+sample_images/*.log
+sample_images/results/*.txt

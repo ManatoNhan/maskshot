@@ -1,0 +1,186 @@
+{
+  "image": "images/21_name_variants.png",
+  "title": "週報（同じ人の表記ゆれ）",
+  "scale": 1,
+  "width": 900,
+  "height": 195,
+  "difficulty_notes": "同一人物の表記ゆれ。辞書の『別の表記』登録あり／なしで比較する",
+  "items": [
+    {
+      "text": "ノースウィンド・パートナーズ",
+      "category": "organization",
+      "tags": [
+        "法人格なし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          32,
+          80,
+          195,
+          20
+        ]
+      ],
+      "id": "21_name_variants#1",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "渡辺 健二",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          241,
+          80,
+          59,
+          20
+        ]
+      ],
+      "id": "21_name_variants#2",
+      "category_ja": "人名"
+    },
+    {
+      "text": "渡邊",
+      "category": "person",
+      "tags": [
+        "異体字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          429,
+          80,
+          28,
+          20
+        ]
+      ],
+      "id": "21_name_variants#3",
+      "category_ja": "人名"
+    },
+    {
+      "text": "ワタナベ",
+      "category": "person",
+      "tags": [
+        "カタカナ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          597,
+          80,
+          56,
+          20
+        ]
+      ],
+      "id": "21_name_variants#4",
+      "category_ja": "人名"
+    },
+    {
+      "text": "K. Watanabe",
+      "category": "person",
+      "tags": [
+        "イニシャル"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          175,
+          102,
+          81,
+          20
+        ]
+      ],
+      "id": "21_name_variants#5",
+      "category_ja": "人名"
+    },
+    {
+      "text": "渡辺",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          74,
+          139,
+          28,
+          20
+        ]
+      ],
+      "id": "21_name_variants#6",
+      "category_ja": "人名"
+    },
+    {
+      "text": "上野",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          214,
+          139,
+          28,
+          20
+        ]
+      ],
+      "id": "21_name_variants#7",
+      "category_ja": "人名"
+    },
+    {
+      "text": "ナベさん",
+      "category": "person",
+      "tags": [
+        "あだ名"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          427,
+          139,
+          56,
+          20
+        ]
+      ],
+      "id": "21_name_variants#8",
+      "category_ja": "人名"
+    },
+    {
+      "text": "Kenji",
+      "category": "person",
+      "tags": [
+        "名のみ",
+        "ローマ字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          650,
+          139,
+          33,
+          20
+        ]
+      ],
+      "id": "21_name_variants#9",
+      "category_ja": "人名"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "週報 12/14〜12/18",
+      "reason": "見出し",
+      "boxes": [
+        [
+          32,
+          37,
+          143,
+          24
+        ]
+      ],
+      "id": "21_name_variants#n1"
+    }
+  ]
+}

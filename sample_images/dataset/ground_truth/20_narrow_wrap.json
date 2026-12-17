@@ -1,0 +1,113 @@
+{
+  "image": "images/20_narrow_wrap.png",
+  "title": "幅の狭い吹き出し（URL・住所・メールが折り返す）",
+  "scale": 2,
+  "width": 840,
+  "height": 512,
+  "difficulty_notes": "URL・住所・メールが2〜3行に折り返す（正解の boxes が複数ある）",
+  "items": [
+    {
+      "text": "https://sharepoint.example.com/sites/sales/Shared%20Documents/2026/estimate/himawari-do_v3.xlsx",
+      "category": "url_ip",
+      "tags": [
+        "折り返し",
+        "長いURL"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          52,
+          91,
+          614,
+          40
+        ],
+        [
+          52,
+          136,
+          623,
+          40
+        ],
+        [
+          52,
+          180,
+          120,
+          40
+        ]
+      ],
+      "id": "20_narrow_wrap#1",
+      "category_ja": "URL・IPアドレス"
+    },
+    {
+      "text": "〒101-0047",
+      "category": "postal",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          588,
+          289,
+          147,
+          40
+        ]
+      ],
+      "id": "20_narrow_wrap#2",
+      "category_ja": "郵便番号"
+    },
+    {
+      "text": "東京都千代田区内神田2丁目15番9号 エックスビル7階 経理部宛",
+      "category": "address",
+      "tags": [
+        "折り返し"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          740,
+          289,
+          28,
+          40
+        ],
+        [
+          164,
+          334,
+          615,
+          40
+        ],
+        [
+          164,
+          379,
+          146,
+          40
+        ]
+      ],
+      "id": "20_narrow_wrap#3",
+      "category_ja": "住所"
+    },
+    {
+      "text": "invoice-receive.accounting-dept@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "折り返し",
+        "長いメール"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          546,
+          379,
+          234,
+          40
+        ],
+        [
+          164,
+          423,
+          462,
+          40
+        ]
+      ],
+      "id": "20_narrow_wrap#4",
+      "category_ja": "メールアドレス"
+    }
+  ],
+  "negatives": []
+}

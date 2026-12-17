@@ -1,0 +1,288 @@
+{
+  "image": "images/02_mail_thread_quoted.png",
+  "title": "返信メール（引用・英語署名・敬称の揺れ）",
+  "scale": 1,
+  "width": 900,
+  "height": 377,
+  "difficulty_notes": "",
+  "items": [
+    {
+      "text": "山田",
+      "category": "person",
+      "tags": [
+        "姓のみ",
+        "敬称つき"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          32,
+          35,
+          28,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#1",
+      "category_ja": "人名"
+    },
+    {
+      "text": "ノースウィンド・パートナーズ",
+      "category": "organization",
+      "tags": [
+        "カタカナ社名"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          227,
+          67,
+          195,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#2",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "渡辺",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          435,
+          67,
+          28,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#3",
+      "category_ja": "人名"
+    },
+    {
+      "text": "上野",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          354,
+          90,
+          28,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#4",
+      "category_ja": "人名"
+    },
+    {
+      "text": "Kenji Watanabe",
+      "category": "person",
+      "tags": [
+        "ローマ字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          32,
+          145,
+          101,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#5",
+      "category_ja": "人名"
+    },
+    {
+      "text": "Northwind Partners Inc.",
+      "category": "organization",
+      "tags": [
+        "英語社名"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          144,
+          145,
+          155,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#6",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "+81-3-5577-0192",
+      "category": "phone",
+      "tags": [
+        "国際表記"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          78,
+          167,
+          108,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#7",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "k.watanabe@northwind.example.com",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          76,
+          189,
+          249,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#8",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "山田 太一",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          187,
+          222,
+          59,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#9",
+      "category_ja": "人名"
+    },
+    {
+      "text": "t.yamada@himawari-do.example.co.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          257,
+          222,
+          253,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#10",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "渡辺",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          60,
+          254,
+          28,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#11",
+      "category_ja": "人名"
+    },
+    {
+      "text": "ひまわり堂",
+      "category": "organization",
+      "tags": [
+        "法人格なし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          267,
+          277,
+          70,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#12",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "山田",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          351,
+          277,
+          28,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#13",
+      "category_ja": "人名"
+    },
+    {
+      "text": "横浜市西区みなとみらい8-1-3",
+      "category": "address",
+      "tags": [
+        "都道府県なし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          312,
+          299,
+          187,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#14",
+      "category_ja": "住所"
+    },
+    {
+      "text": "045-222-1980",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          144,
+          321,
+          87,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#15",
+      "category_ja": "電話番号"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "2026/12/14(月) 18:03",
+      "reason": "日付",
+      "boxes": [
+        [
+          49,
+          222,
+          135,
+          20
+        ]
+      ],
+      "id": "02_mail_thread_quoted#n1"
+    }
+  ]
+}

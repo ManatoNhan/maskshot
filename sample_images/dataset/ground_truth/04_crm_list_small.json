@@ -1,0 +1,1021 @@
+{
+  "image": "images/04_crm_list_small.png",
+  "title": "顧客管理の一覧表（12px・表形式）",
+  "scale": 1,
+  "width": 1280,
+  "height": 334,
+  "difficulty_notes": "12px・等倍（Retinaなし）。小さい文字のOCR精度を見る",
+  "items": [
+    {
+      "text": "CUST-004821",
+      "category": "custom",
+      "tags": [
+        "顧客ID"
+      ],
+      "requires_dictionary": true,
+      "boxes": [
+        [
+          10,
+          83,
+          73,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#1",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "株式会社ひまわり堂",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          123,
+          83,
+          108,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#2",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "山田 太一",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          409,
+          83,
+          51,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#3",
+      "category_ja": "人名"
+    },
+    {
+      "text": "03-3456-7788",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          512,
+          83,
+          75,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#4",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "t.yamada@himawari-do.example.co.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          636,
+          83,
+          217,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#5",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "東京都台東区浅草橋3-21-5",
+      "category": "address",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          944,
+          83,
+          143,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#6",
+      "category_ja": "住所"
+    },
+    {
+      "text": "CUST-004822",
+      "category": "custom",
+      "tags": [
+        "顧客ID"
+      ],
+      "requires_dictionary": true,
+      "boxes": [
+        [
+          10,
+          115,
+          73,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#7",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "有限会社みどり製作所",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          123,
+          115,
+          120,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#8",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "斎藤 恵",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          409,
+          115,
+          39,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#9",
+      "category_ja": "人名"
+    },
+    {
+      "text": "048-771-2034",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          512,
+          115,
+          75,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#10",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "m.saito@midori-ss.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          636,
+          115,
+          171,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#11",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "埼玉県川口市本町2-8-14",
+      "category": "address",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          944,
+          115,
+          131,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#12",
+      "category_ja": "住所"
+    },
+    {
+      "text": "CUST-004830",
+      "category": "custom",
+      "tags": [
+        "顧客ID"
+      ],
+      "requires_dictionary": true,
+      "boxes": [
+        [
+          10,
+          148,
+          73,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#13",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "合同会社ブルーライン",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          123,
+          148,
+          120,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#14",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "Liam Carter",
+      "category": "person",
+      "tags": [
+        "ローマ字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          409,
+          148,
+          65,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#15",
+      "category_ja": "人名"
+    },
+    {
+      "text": "050-3184-6620",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          512,
+          148,
+          82,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#16",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "liam@blueline.example.com",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          636,
+          148,
+          160,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#17",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "大阪府大阪市北区梅田1-12-17",
+      "category": "address",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          944,
+          148,
+          162,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#18",
+      "category_ja": "住所"
+    },
+    {
+      "text": "CUST-004834",
+      "category": "custom",
+      "tags": [
+        "顧客ID"
+      ],
+      "requires_dictionary": true,
+      "boxes": [
+        [
+          10,
+          180,
+          73,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#19",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "（株）大和精機",
+      "category": "organization",
+      "tags": [
+        "略記（株）"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          123,
+          180,
+          84,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#20",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "小林 誠一",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          409,
+          180,
+          51,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#21",
+      "category_ja": "人名"
+    },
+    {
+      "text": "0566-21-4410",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          512,
+          180,
+          75,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#22",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "kobayashi@yamato-seiki.example.co.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          636,
+          180,
+          221,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#23",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "愛知県刈谷市一ツ木町5-3-2",
+      "category": "address",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          944,
+          180,
+          148,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#24",
+      "category_ja": "住所"
+    },
+    {
+      "text": "CUST-004841",
+      "category": "custom",
+      "tags": [
+        "顧客ID"
+      ],
+      "requires_dictionary": true,
+      "boxes": [
+        [
+          10,
+          212,
+          73,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#25",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "一般社団法人つばさ会",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          123,
+          212,
+          120,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#26",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "中島 由紀子",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          409,
+          212,
+          63,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#27",
+      "category_ja": "人名"
+    },
+    {
+      "text": "011-207-5536",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          512,
+          212,
+          75,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#28",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "nakajima@tsubasa.example.or.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          636,
+          212,
+          187,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#29",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "北海道札幌市中央区北3条西4-1",
+      "category": "address",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          944,
+          212,
+          168,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#30",
+      "category_ja": "住所"
+    },
+    {
+      "text": "CUST-004853",
+      "category": "custom",
+      "tags": [
+        "顧客ID"
+      ],
+      "requires_dictionary": true,
+      "boxes": [
+        [
+          10,
+          244,
+          73,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#31",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "サクラ物産株式会社",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          123,
+          244,
+          108,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#32",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "松本 大輔",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          409,
+          244,
+          51,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#33",
+      "category_ja": "人名"
+    },
+    {
+      "text": "092-415-3307",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          512,
+          244,
+          75,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#34",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "d.matsumoto@sakura-bussan.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          636,
+          244,
+          234,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#35",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "福岡県福岡市博多区博多駅前2-5-9",
+      "category": "address",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          944,
+          244,
+          184,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#36",
+      "category_ja": "住所"
+    },
+    {
+      "text": "CUST-004860",
+      "category": "custom",
+      "tags": [
+        "顧客ID"
+      ],
+      "requires_dictionary": true,
+      "boxes": [
+        [
+          10,
+          276,
+          73,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#37",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "株式会社コモレビデザイン",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          123,
+          276,
+          144,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#38",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "高木 遥",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          409,
+          276,
+          39,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#39",
+      "category_ja": "人名"
+    },
+    {
+      "text": "03-6804-1129",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          512,
+          276,
+          75,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#40",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "takagi@komorebi.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          636,
+          276,
+          165,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#41",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "東京都目黒区中目黒1-4-22",
+      "category": "address",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          944,
+          276,
+          143,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#42",
+      "category_ja": "住所"
+    },
+    {
+      "text": "CUST-004862",
+      "category": "custom",
+      "tags": [
+        "顧客ID"
+      ],
+      "requires_dictionary": true,
+      "boxes": [
+        [
+          10,
+          309,
+          73,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#43",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "ノースウィンド・パートナーズ株式会社",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          123,
+          309,
+          215,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#44",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "渡辺 健二",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          409,
+          309,
+          51,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#45",
+      "category_ja": "人名"
+    },
+    {
+      "text": "03-5577-0192",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          512,
+          309,
+          75,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#46",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "k.watanabe@northwind.example.com",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          636,
+          309,
+          213,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#47",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "東京都千代田区丸の内2-3-1",
+      "category": "address",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          944,
+          309,
+          148,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#48",
+      "category_ja": "住所"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "顧客一覧",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          16,
+          10,
+          60,
+          24
+        ]
+      ],
+      "id": "04_crm_list_small#n1"
+    },
+    {
+      "text": "8件",
+      "reason": "件数",
+      "boxes": [
+        [
+          88,
+          14,
+          19,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n2"
+    },
+    {
+      "text": "顧客ID",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          10,
+          51,
+          37,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n3"
+    },
+    {
+      "text": "会社名",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          123,
+          51,
+          36,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n4"
+    },
+    {
+      "text": "担当者",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          409,
+          51,
+          36,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n5"
+    },
+    {
+      "text": "電話番号",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          512,
+          51,
+          48,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n6"
+    },
+    {
+      "text": "メール",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          636,
+          51,
+          36,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n7"
+    },
+    {
+      "text": "住所",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          944,
+          51,
+          24,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n8"
+    },
+    {
+      "text": "ステータス",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          1193,
+          51,
+          60,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n9"
+    },
+    {
+      "text": "商談中",
+      "reason": "ステータス",
+      "boxes": [
+        [
+          1193,
+          83,
+          36,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n10"
+    },
+    {
+      "text": "契約済",
+      "reason": "ステータス",
+      "boxes": [
+        [
+          1193,
+          115,
+          36,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n11"
+    },
+    {
+      "text": "失注",
+      "reason": "ステータス",
+      "boxes": [
+        [
+          1193,
+          148,
+          24,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n12"
+    },
+    {
+      "text": "商談中",
+      "reason": "ステータス",
+      "boxes": [
+        [
+          1193,
+          180,
+          36,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n13"
+    },
+    {
+      "text": "契約済",
+      "reason": "ステータス",
+      "boxes": [
+        [
+          1193,
+          212,
+          36,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n14"
+    },
+    {
+      "text": "見込み",
+      "reason": "ステータス",
+      "boxes": [
+        [
+          1193,
+          244,
+          36,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n15"
+    },
+    {
+      "text": "契約済",
+      "reason": "ステータス",
+      "boxes": [
+        [
+          1193,
+          276,
+          36,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n16"
+    },
+    {
+      "text": "商談中",
+      "reason": "ステータス",
+      "boxes": [
+        [
+          1193,
+          309,
+          36,
+          17
+        ]
+      ],
+      "id": "04_crm_list_small#n17"
+    }
+  ]
+}

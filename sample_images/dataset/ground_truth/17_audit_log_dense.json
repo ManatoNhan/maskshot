@@ -1,0 +1,1017 @@
+{
+  "image": "images/17_audit_log_dense.png",
+  "title": "監査ログ（10.5px・密集・等倍）",
+  "scale": 1,
+  "width": 1000,
+  "height": 348,
+  "difficulty_notes": "10.5px・等倍。OCRが最も苦しい条件",
+  "items": [
+    {
+      "text": "前田 美咲",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          32,
+          44,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#1",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user438@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          32,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#2",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "木村 葵",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          52,
+          34,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#3",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user327@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          52,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#4",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "岡本 悠真",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          72,
+          44,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#5",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user735@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          72,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#6",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "前田 葵",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          92,
+          34,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#7",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user625@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          92,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#8",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "池田 大翔",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          111,
+          44,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#9",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user889@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          111,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#10",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "木村 湊",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          131,
+          34,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#11",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user790@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          131,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#12",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "清水 悠真",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          151,
+          44,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#13",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user773@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          151,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#14",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "岡本 悠真",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          171,
+          44,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#15",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user207@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          171,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#16",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "阿部 陽菜",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          191,
+          44,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#17",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user747@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          191,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#18",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "橋本 凛",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          210,
+          34,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#19",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user735@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          210,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#20",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "林 凛",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          230,
+          23,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#21",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user299@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          230,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#22",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "阿部 颯太",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          250,
+          44,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#23",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user385@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          250,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#24",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "山崎 颯太",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          270,
+          44,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#25",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user320@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          270,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#26",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "林 美咲",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          290,
+          34,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#27",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user335@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          290,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#28",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "林 悠真",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          309,
+          34,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#29",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user672@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          309,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#30",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "橋本 美咲",
+      "category": "person",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          163,
+          329,
+          44,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#31",
+      "category_ja": "人名"
+    },
+    {
+      "text": "user784@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "小さい文字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          293,
+          329,
+          142,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#32",
+      "category_ja": "メールアドレス"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "監査ログ",
+      "reason": "見出し",
+      "boxes": [
+        [
+          10,
+          7,
+          48,
+          17
+        ]
+      ],
+      "id": "17_audit_log_dense#n1"
+    },
+    {
+      "text": "12/16 08:43",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          32,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n2"
+    },
+    {
+      "text": "ログインしました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          32,
+          84,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n3"
+    },
+    {
+      "text": "12/16 08:38",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          52,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n4"
+    },
+    {
+      "text": "ファイルを共有しました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          52,
+          116,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n5"
+    },
+    {
+      "text": "12/16 08:48",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          72,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n6"
+    },
+    {
+      "text": "ファイルを共有しました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          72,
+          116,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n7"
+    },
+    {
+      "text": "12/16 09:53",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          92,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n8"
+    },
+    {
+      "text": "ログインしました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          92,
+          84,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n9"
+    },
+    {
+      "text": "12/16 09:53",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          111,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n10"
+    },
+    {
+      "text": "ログインしました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          111,
+          84,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n11"
+    },
+    {
+      "text": "12/16 09:24",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          131,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n12"
+    },
+    {
+      "text": "ファイルをダウンロードしました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          131,
+          158,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n13"
+    },
+    {
+      "text": "12/16 10:52",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          151,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n14"
+    },
+    {
+      "text": "ファイルをダウンロードしました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          151,
+          158,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n15"
+    },
+    {
+      "text": "12/16 10:50",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          171,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n16"
+    },
+    {
+      "text": "ファイルを共有しました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          171,
+          116,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n17"
+    },
+    {
+      "text": "12/16 10:03",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          191,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n18"
+    },
+    {
+      "text": "ファイルを共有しました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          191,
+          116,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n19"
+    },
+    {
+      "text": "12/16 11:01",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          210,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n20"
+    },
+    {
+      "text": "ファイルをダウンロードしました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          210,
+          158,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n21"
+    },
+    {
+      "text": "12/16 11:28",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          230,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n22"
+    },
+    {
+      "text": "ログインしました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          230,
+          84,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n23"
+    },
+    {
+      "text": "12/16 11:11",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          250,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n24"
+    },
+    {
+      "text": "ファイルをダウンロードしました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          250,
+          158,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n25"
+    },
+    {
+      "text": "12/16 12:54",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          270,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n26"
+    },
+    {
+      "text": "ファイルを共有しました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          270,
+          116,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n27"
+    },
+    {
+      "text": "12/16 12:12",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          290,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n28"
+    },
+    {
+      "text": "権限を変更しました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          290,
+          95,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n29"
+    },
+    {
+      "text": "12/16 12:13",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          309,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n30"
+    },
+    {
+      "text": "ファイルを共有しました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          309,
+          116,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n31"
+    },
+    {
+      "text": "12/16 13:19",
+      "reason": "時刻",
+      "boxes": [
+        [
+          8,
+          329,
+          56,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n32"
+    },
+    {
+      "text": "ファイルをダウンロードしました",
+      "reason": "操作内容",
+      "boxes": [
+        [
+          634,
+          329,
+          158,
+          15
+        ]
+      ],
+      "id": "17_audit_log_dense#n33"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "image": "images/22_negatives_heavy.png",
+  "title": "隠すべきでない文字が多い画面（誤検出の確認）",
+  "scale": 2,
+  "width": 1800,
+  "height": 770,
+  "difficulty_notes": "正解は2件だけ。negatives を何件拾ってしまうかを見る",
+  "items": [
+    {
+      "text": "西村 陽介",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1205,
+          40,
+          110,
+          38
+        ]
+      ],
+      "id": "22_negatives_heavy#1",
+      "category_ja": "人名"
+    },
+    {
+      "text": "y.nishimura@ex-corp.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1329,
+          40,
+          398,
+          38
+        ]
+      ],
+      "id": "22_negatives_heavy#2",
+      "category_ja": "メールアドレス"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "アカウント設定",
+      "reason": "見出し",
+      "boxes": [
+        [
+          64,
+          40,
+          252,
+          58
+        ]
+      ],
+      "id": "22_negatives_heavy#n1"
+    },
+    {
+      "text": "連携中のサービス：Google Workspace、Slack、Microsoft 365",
+      "reason": "製品名",
+      "boxes": [
+        [
+          64,
+          150,
+          795,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n2"
+    },
+    {
+      "text": "注文番号：2026 1217 0015 8432",
+      "reason": "Luhnに通らない16桁",
+      "boxes": [
+        [
+          64,
+          222,
+          407,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n3"
+    },
+    {
+      "text": "バージョン 4.2.1",
+      "reason": "バージョン番号",
+      "boxes": [
+        [
+          499,
+          222,
+          208,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n4"
+    },
+    {
+      "text": "本サービスは東京都・大阪府の拠点から提供しています。",
+      "reason": "地名（住所ではない）",
+      "boxes": [
+        [
+          64,
+          295,
+          724,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n5"
+    },
+    {
+      "text": "株式会社の設立手続きについてはヘルプをご覧ください。",
+      "reason": "一般名詞としての株式会社",
+      "boxes": [
+        [
+          64,
+          368,
+          727,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n6"
+    },
+    {
+      "text": "担当者",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          64,
+          441,
+          84,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n7"
+    },
+    {
+      "text": "未設定",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          176,
+          441,
+          84,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n8"
+    },
+    {
+      "text": "氏名",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          288,
+          441,
+          56,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n9"
+    },
+    {
+      "text": "（入力してください）",
+      "reason": "プレースホルダー",
+      "boxes": [
+        [
+          372,
+          441,
+          264,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n10"
+    },
+    {
+      "text": "Visa",
+      "reason": "ブランド名",
+      "boxes": [
+        [
+          204,
+          514,
+          53,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n11"
+    },
+    {
+      "text": "1881",
+      "reason": "カード下4桁（表示してよい）",
+      "boxes": [
+        [
+          315,
+          514,
+          62,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n12"
+    },
+    {
+      "text": "サポート窓口の受付時間は平日9:00〜18:00です。",
+      "reason": "一般的な説明文",
+      "boxes": [
+        [
+          64,
+          586,
+          626,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n13"
+    },
+    {
+      "text": "田園調布店・春日部店・青山店 の3店舗で取扱い",
+      "reason": "人名に見える地名・店名",
+      "boxes": [
+        [
+          64,
+          659,
+          610,
+          40
+        ]
+      ],
+      "id": "22_negatives_heavy#n14"
+    }
+  ]
+}

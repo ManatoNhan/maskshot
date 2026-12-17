@@ -1,0 +1,301 @@
+{
+  "image": "images/11_meeting_minutes.png",
+  "title": "議事録（敬称なし・役職つき・略称）",
+  "scale": 2,
+  "width": 1720,
+  "height": 816,
+  "difficulty_notes": "1文字の姓（森）、ひらがなの名だけ、社名の略称など、LLMが苦手そうなもの",
+  "items": [
+    {
+      "text": "高橋",
+      "category": "person",
+      "tags": [
+        "姓のみ",
+        "役職つき"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          282,
+          238,
+          56,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#1",
+      "category_ja": "人名"
+    },
+    {
+      "text": "川口",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          422,
+          238,
+          56,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#2",
+      "category_ja": "人名"
+    },
+    {
+      "text": "森",
+      "category": "person",
+      "tags": [
+        "1文字姓",
+        "敬称なし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          632,
+          238,
+          28,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#3",
+      "category_ja": "人名"
+    },
+    {
+      "text": "藤田",
+      "category": "person",
+      "tags": [
+        "姓のみ",
+        "敬称なし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          688,
+          238,
+          56,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#4",
+      "category_ja": "人名"
+    },
+    {
+      "text": "サンプルHD",
+      "category": "organization",
+      "tags": [
+        "略称"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          152,
+          400,
+          151,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#5",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "高橋",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          608,
+          400,
+          56,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#6",
+      "category_ja": "人名"
+    },
+    {
+      "text": "大和精機",
+      "category": "organization",
+      "tags": [
+        "法人格なし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          152,
+          445,
+          112,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#7",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "ORCA",
+      "category": "custom",
+      "tags": [
+        "案件コード名"
+      ],
+      "requires_dictionary": true,
+      "boxes": [
+        [
+          600,
+          445,
+          73,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#8",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "森",
+      "category": "person",
+      "tags": [
+        "1文字姓"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          152,
+          490,
+          28,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#9",
+      "category_ja": "人名"
+    },
+    {
+      "text": "ABC社",
+      "category": "organization",
+      "tags": [
+        "略称・社"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          208,
+          490,
+          81,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#10",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "川口",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          152,
+          652,
+          56,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#11",
+      "category_ja": "人名"
+    },
+    {
+      "text": "藤田",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          628,
+          652,
+          56,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#12",
+      "category_ja": "人名"
+    },
+    {
+      "text": "あさみ",
+      "category": "person",
+      "tags": [
+        "ひらがな名のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          152,
+          696,
+          84,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#13",
+      "category_ja": "人名"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "定例会議 議事録",
+      "reason": "見出し",
+      "boxes": [
+        [
+          72,
+          87,
+          318,
+          64
+        ]
+      ],
+      "id": "11_meeting_minutes#n1"
+    },
+    {
+      "text": "日時：2026年12月16日 14:00〜15:00",
+      "reason": "日付",
+      "boxes": [
+        [
+          72,
+          193,
+          467,
+          40
+        ]
+      ],
+      "id": "11_meeting_minutes#n2"
+    },
+    {
+      "text": "決定事項",
+      "reason": "見出し",
+      "boxes": [
+        [
+          72,
+          313,
+          128,
+          48
+        ]
+      ],
+      "id": "11_meeting_minutes#n3"
+    },
+    {
+      "text": "宿題",
+      "reason": "見出し",
+      "boxes": [
+        [
+          72,
+          564,
+          64,
+          48
+        ]
+      ],
+      "id": "11_meeting_minutes#n4"
+    }
+  ]
+}

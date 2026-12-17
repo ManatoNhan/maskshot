@@ -1,0 +1,467 @@
+{
+  "image": "images/01_mail_inbox.png",
+  "title": "メーラー（受信一覧＋本文、署名つき）",
+  "scale": 2,
+  "width": 2200,
+  "height": 942,
+  "difficulty_notes": "",
+  "items": [
+    {
+      "text": "中村 彩",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          32,
+          116,
+          84,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#1",
+      "category_ja": "人名"
+    },
+    {
+      "text": "サンプル商事",
+      "category": "organization",
+      "tags": [
+        "略記"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          58,
+          158,
+          155,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#2",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "Kenji Watanabe",
+      "category": "person",
+      "tags": [
+        "ローマ字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          32,
+          283,
+          199,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#3",
+      "category_ja": "人名"
+    },
+    {
+      "text": "吉田",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          116,
+          450,
+          52,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#4",
+      "category_ja": "人名"
+    },
+    {
+      "text": "小林 誠一",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          32,
+          616,
+          110,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#5",
+      "category_ja": "人名"
+    },
+    {
+      "text": "大和精機",
+      "category": "organization",
+      "tags": [
+        "法人格なし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          136,
+          658,
+          104,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#6",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "サンプル商事",
+      "category": "organization",
+      "tags": [
+        "略記"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          896,
+          138,
+          239,
+          58
+        ]
+      ],
+      "id": "01_mail_inbox#7",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "中村 彩",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          856,
+          226,
+          90,
+          40
+        ]
+      ],
+      "id": "01_mail_inbox#8",
+      "category_ja": "人名"
+    },
+    {
+      "text": "aya.nakamura@sample-shoji.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          968,
+          226,
+          533,
+          40
+        ]
+      ],
+      "id": "01_mail_inbox#9",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "株式会社サンプル商事",
+      "category": "organization",
+      "tags": [
+        "法人格あり"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          856,
+          384,
+          279,
+          40
+        ]
+      ],
+      "id": "01_mail_inbox#10",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "中村",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1163,
+          384,
+          56,
+          40
+        ]
+      ],
+      "id": "01_mail_inbox#11",
+      "category_ja": "人名"
+    },
+    {
+      "text": "田島",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1192,
+          543,
+          56,
+          40
+        ]
+      ],
+      "id": "01_mail_inbox#12",
+      "category_ja": "人名"
+    },
+    {
+      "text": "株式会社サンプル商事",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          856,
+          651,
+          259,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#13",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "中村 彩",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          856,
+          693,
+          84,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#14",
+      "category_ja": "人名"
+    },
+    {
+      "text": "Aya Nakamura",
+      "category": "person",
+      "tags": [
+        "ローマ字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          966,
+          693,
+          175,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#15",
+      "category_ja": "人名"
+    },
+    {
+      "text": "〒150-0002",
+      "category": "postal",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          856,
+          734,
+          136,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#16",
+      "category_ja": "郵便番号"
+    },
+    {
+      "text": "東京都渋谷区渋谷9丁目8-7 サンプルビル5F",
+      "category": "address",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          998,
+          734,
+          502,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#17",
+      "category_ja": "住所"
+    },
+    {
+      "text": "03-6912-4471",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          914,
+          776,
+          162,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#18",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "080-4417-2093",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1197,
+          776,
+          177,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#19",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "https://sample-shoji.example.jp",
+      "category": "url_ip",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          856,
+          817,
+          388,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#20",
+      "category_ja": "URL・IPアドレス"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "受信トレイ",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          40,
+          25,
+          140,
+          45
+        ]
+      ],
+      "id": "01_mail_inbox#n1"
+    },
+    {
+      "text": "12/15",
+      "reason": "日付",
+      "boxes": [
+        [
+          698,
+          116,
+          68,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#n2"
+    },
+    {
+      "text": "12/15",
+      "reason": "日付",
+      "boxes": [
+        [
+          698,
+          283,
+          68,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#n3"
+    },
+    {
+      "text": "経理部",
+      "reason": "部署名",
+      "boxes": [
+        [
+          32,
+          450,
+          78,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#n4"
+    },
+    {
+      "text": "12/14",
+      "reason": "日付",
+      "boxes": [
+        [
+          698,
+          450,
+          68,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#n5"
+    },
+    {
+      "text": "12/13",
+      "reason": "日付",
+      "boxes": [
+        [
+          698,
+          616,
+          68,
+          38
+        ]
+      ],
+      "id": "01_mail_inbox#n6"
+    },
+    {
+      "text": "自分",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          916,
+          275,
+          48,
+          34
+        ]
+      ],
+      "id": "01_mail_inbox#n7"
+    },
+    {
+      "text": "2026年12月15日 10:42",
+      "reason": "日付",
+      "boxes": [
+        [
+          988,
+          275,
+          244,
+          34
+        ]
+      ],
+      "id": "01_mail_inbox#n8"
+    },
+    {
+      "text": "お世話になっております。",
+      "reason": "定型文",
+      "boxes": [
+        [
+          856,
+          340,
+          331,
+          40
+        ]
+      ],
+      "id": "01_mail_inbox#n9"
+    }
+  ]
+}

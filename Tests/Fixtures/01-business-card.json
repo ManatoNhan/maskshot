@@ -1,0 +1,92 @@
+{
+  "items" : [
+    {
+      "category" : "organization",
+      "height" : 39.8,
+      "text" : "株式会社ミナモト精工",
+      "width" : 438.1,
+      "x" : 120.7,
+      "y" : 102.3
+    },
+    {
+      "height" : 25,
+      "text" : "営業本部 第二営業部",
+      "width" : 258.6,
+      "x" : 121.7,
+      "y" : 221.8
+    },
+    {
+      "category" : "person",
+      "height" : 57.8,
+      "text" : "西園寺 直樹",
+      "width" : 338,
+      "x" : 122.9,
+      "y" : 283.3
+    },
+    {
+      "category" : "person",
+      "height" : 23.7,
+      "text" : "Naoki Saionji",
+      "width" : 152,
+      "x" : 121.9,
+      "y" : 385.4
+    },
+    {
+      "category" : "postalCode",
+      "height" : 23.7,
+      "text" : "〒530-0001",
+      "width" : 147.4,
+      "x" : 122.7,
+      "y" : 505.4
+    },
+    {
+      "category" : "address",
+      "height" : 23.7,
+      "text" : "大阪府大阪市北区梅田9-8-7 ミナモトビル12階",
+      "width" : 558.3,
+      "x" : 281.1,
+      "y" : 505.4
+    },
+    {
+      "category" : "phone",
+      "height" : 23.7,
+      "text" : "06-5550-0142",
+      "width" : 188,
+      "x" : 174.9,
+      "y" : 557.4
+    },
+    {
+      "category" : "phone",
+      "height" : 23.7,
+      "text" : "06-5550-0143",
+      "width" : 188.5,
+      "x" : 447.5,
+      "y" : 557.4
+    },
+    {
+      "category" : "phone",
+      "height" : 23.7,
+      "text" : "０９０－５５５０－０１４４",
+      "width" : 325.7,
+      "x" : 183.2,
+      "y" : 609.4
+    },
+    {
+      "category" : "email",
+      "height" : 23.7,
+      "text" : "n.saionji@minamoto-seiko.example.com",
+      "width" : 479.7,
+      "x" : 205.5,
+      "y" : 661.4
+    },
+    {
+      "category" : "urlOrIP",
+      "height" : 23.7,
+      "text" : "https://www.minamoto-seiko.example.com/",
+      "width" : 517.3,
+      "x" : 121.7,
+      "y" : 713.4
+    }
+  ],
+  "title" : "名刺風"
+}

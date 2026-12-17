@@ -1,0 +1,298 @@
+{
+  "image": "images/16_english_crm.png",
+  "title": "英語UIのCRM（英語表記の住所・電話）",
+  "scale": 2,
+  "width": 1800,
+  "height": 686,
+  "difficulty_notes": "",
+  "items": [
+    {
+      "text": "Sakura Trading Co., Ltd.",
+      "category": "organization",
+      "tags": [
+        "英語社名"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          219,
+          34,
+          422,
+          52
+        ]
+      ],
+      "id": "16_english_crm#1",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "Haruka Mori",
+      "category": "person",
+      "tags": [
+        "ローマ字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          408,
+          158,
+          159,
+          40
+        ]
+      ],
+      "id": "16_english_crm#2",
+      "category_ja": "人名"
+    },
+    {
+      "text": "+81 90-2234-1187",
+      "category": "phone",
+      "tags": [
+        "国際表記"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          408,
+          222,
+          228,
+          40
+        ]
+      ],
+      "id": "16_english_crm#3",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "2-14-6 Nishi-Shinjuku, Shinjuku-ku, Tokyo",
+      "category": "address",
+      "tags": [
+        "英語住所"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          408,
+          287,
+          542,
+          40
+        ]
+      ],
+      "id": "16_english_crm#4",
+      "category_ja": "住所"
+    },
+    {
+      "text": "160-0023",
+      "category": "postal",
+      "tags": [
+        "〒なし",
+        "英語住所の中"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          956,
+          287,
+          119,
+          40
+        ]
+      ],
+      "id": "16_english_crm#5",
+      "category_ja": "郵便番号"
+    },
+    {
+      "text": "Daniel Kim",
+      "category": "person",
+      "tags": [
+        "ローマ字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          408,
+          352,
+          141,
+          40
+        ]
+      ],
+      "id": "16_english_crm#6",
+      "category_ja": "人名"
+    },
+    {
+      "text": "daniel.kim@sakura-trading.example.com",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          408,
+          417,
+          538,
+          40
+        ]
+      ],
+      "id": "16_english_crm#7",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "www.sakura-trading.example.com",
+      "category": "url_ip",
+      "tags": [
+        "スキームなしURL"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          408,
+          482,
+          447,
+          40
+        ]
+      ],
+      "id": "16_english_crm#8",
+      "category_ja": "URL・IPアドレス"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "Account",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          48,
+          34,
+          143,
+          52
+        ]
+      ],
+      "id": "16_english_crm#n1"
+    },
+    {
+      "text": "Account Owner",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          48,
+          158,
+          199,
+          40
+        ]
+      ],
+      "id": "16_english_crm#n2"
+    },
+    {
+      "text": "Phone",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          48,
+          222,
+          84,
+          40
+        ]
+      ],
+      "id": "16_english_crm#n3"
+    },
+    {
+      "text": "Billing Address",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          48,
+          287,
+          193,
+          40
+        ]
+      ],
+      "id": "16_english_crm#n4"
+    },
+    {
+      "text": "Primary Contact",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          48,
+          352,
+          213,
+          40
+        ]
+      ],
+      "id": "16_english_crm#n5"
+    },
+    {
+      "text": "Email",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          48,
+          417,
+          74,
+          40
+        ]
+      ],
+      "id": "16_english_crm#n6"
+    },
+    {
+      "text": "Website",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          48,
+          482,
+          104,
+          40
+        ]
+      ],
+      "id": "16_english_crm#n7"
+    },
+    {
+      "text": "Stage",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          48,
+          546,
+          72,
+          40
+        ]
+      ],
+      "id": "16_english_crm#n8"
+    },
+    {
+      "text": "Closed Won",
+      "reason": "ステータス",
+      "boxes": [
+        [
+          408,
+          546,
+          154,
+          40
+        ]
+      ],
+      "id": "16_english_crm#n9"
+    },
+    {
+      "text": "Amount",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          48,
+          611,
+          105,
+          40
+        ]
+      ],
+      "id": "16_english_crm#n10"
+    },
+    {
+      "text": "¥4,800,000",
+      "reason": "金額",
+      "boxes": [
+        [
+          408,
+          611,
+          140,
+          40
+        ]
+      ],
+      "id": "16_english_crm#n11"
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "image": "images/19_zenkaku_phone_formats.png",
+  "title": "全角数字・さまざまな電話番号の書き方",
+  "scale": 2,
+  "width": 1520,
+  "height": 600,
+  "difficulty_notes": "",
+  "items": [
+    {
+      "text": "西村 陽介",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          144,
+          160,
+          118,
+          40
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#1",
+      "category_ja": "人名"
+    },
+    {
+      "text": "０９０－２２１３－４４８９",
+      "category": "phone",
+      "tags": [
+        "全角数字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          353,
+          160,
+          364,
+          40
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#2",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "工藤 菜々子",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          144,
+          217,
+          146,
+          40
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#3",
+      "category_ja": "人名"
+    },
+    {
+      "text": "080 1122 3344",
+      "category": "phone",
+      "tags": [
+        "空白区切り"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          318,
+          217,
+          184,
+          40
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#4",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "中島 由紀子",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          144,
+          273,
+          146,
+          40
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#5",
+      "category_ja": "人名"
+    },
+    {
+      "text": "(011)207-5536",
+      "category": "phone",
+      "tags": [
+        "括弧つき市外局番"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          367,
+          273,
+          184,
+          40
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#6",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "Daniel Kim",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          144,
+          330,
+          141,
+          40
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#7",
+      "category_ja": "人名"
+    },
+    {
+      "text": "+81(0)45-222-1980",
+      "category": "phone",
+      "tags": [
+        "国際表記+(0)"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          313,
+          330,
+          240,
+          40
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#8",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "〒２２０－００１２",
+      "category": "postal",
+      "tags": [
+        "全角数字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          284,
+          387,
+          252,
+          40
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#9",
+      "category_ja": "郵便番号"
+    },
+    {
+      "text": "横浜市西区みなとみらい８－１－３",
+      "category": "address",
+      "tags": [
+        "全角数字",
+        "都道府県なし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          542,
+          387,
+          448,
+          40
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#10",
+      "category_ja": "住所"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "緊急連絡網（2026年度）",
+      "reason": "見出し",
+      "boxes": [
+        [
+          64,
+          75,
+          372,
+          48
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#n1"
+    },
+    {
+      "text": "※ 内線番号（4桁）は掲載していません。",
+      "reason": "注意書き",
+      "boxes": [
+        [
+          64,
+          460,
+          449,
+          34
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#n2"
+    },
+    {
+      "text": "※ 2026年4月1日 改訂",
+      "reason": "日付",
+      "boxes": [
+        [
+          64,
+          498,
+          235,
+          34
+        ]
+      ],
+      "id": "19_zenkaku_phone_formats#n3"
+    }
+  ]
+}

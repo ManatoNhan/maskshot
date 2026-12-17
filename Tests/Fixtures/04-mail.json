@@ -1,0 +1,266 @@
+{
+  "items" : [
+    {
+      "category" : "person",
+      "height" : 11.8,
+      "text" : "九条",
+      "width" : 24.8,
+      "x" : 70.5,
+      "y" : 18.7
+    },
+    {
+      "category" : "person",
+      "height" : 11.8,
+      "text" : "真壁",
+      "width" : 24.4,
+      "x" : 104.4,
+      "y" : 18.7
+    },
+    {
+      "category" : "organization",
+      "height" : 11.8,
+      "text" : "ネオテック",
+      "width" : 61.7,
+      "x" : 301.9,
+      "y" : 18.7
+    },
+    {
+      "category" : "person",
+      "height" : 11.8,
+      "text" : "渡瀬",
+      "width" : 25,
+      "x" : 112,
+      "y" : 98.7
+    },
+    {
+      "category" : "person",
+      "height" : 11.8,
+      "text" : "山県",
+      "width" : 24,
+      "x" : 146.4,
+      "y" : 98.7
+    },
+    {
+      "category" : "organization",
+      "height" : 11.8,
+      "text" : "JABC",
+      "width" : 34.1,
+      "x" : 276.9,
+      "y" : 98.7
+    },
+    {
+      "category" : "person",
+      "height" : 11.8,
+      "text" : "Suzuki Kenta",
+      "width" : 81.9,
+      "x" : 70.8,
+      "y" : 178.7
+    },
+    {
+      "category" : "organization",
+      "height" : 11.8,
+      "text" : "JABC",
+      "width" : 34.1,
+      "x" : 300.9,
+      "y" : 178.7
+    },
+    {
+      "category" : "person",
+      "height" : 11.8,
+      "text" : "yamamoto rie",
+      "width" : 86.5,
+      "x" : 70.5,
+      "y" : 258.7
+    },
+    {
+      "category" : "organization",
+      "height" : 11.8,
+      "text" : "ネオテック",
+      "width" : 61.7,
+      "x" : 311.1,
+      "y" : 258.7
+    },
+    {
+      "height" : 11.8,
+      "text" : "Cloud Vendor Team",
+      "width" : 124.7,
+      "x" : 70.9,
+      "y" : 338.7
+    },
+    {
+      "category" : "person",
+      "height" : 11.8,
+      "text" : "Mori Tatsuya",
+      "width" : 79.9,
+      "x" : 71.3,
+      "y" : 418.7
+    },
+    {
+      "category" : "organization",
+      "height" : 11.8,
+      "text" : "JABC",
+      "width" : 34.1,
+      "x" : 302,
+      "y" : 418.7
+    },
+    {
+      "category" : "person",
+      "height" : 11.8,
+      "text" : "Kirishima",
+      "width" : 56.9,
+      "x" : 104.9,
+      "y" : 498.7
+    },
+    {
+      "category" : "organization",
+      "height" : 11.8,
+      "text" : "アオバ運輸",
+      "width" : 62.9,
+      "x" : 271.4,
+      "y" : 498.7
+    },
+    {
+      "category" : "person",
+      "height" : 11.8,
+      "text" : "青柳",
+      "width" : 24,
+      "x" : 70.9,
+      "y" : 578.7
+    },
+    {
+      "category" : "organization",
+      "height" : 11.8,
+      "text" : "株式会社カガミ商事",
+      "width" : 115.3,
+      "x" : 270.5,
+      "y" : 578.7
+    },
+    {
+      "height" : 11.8,
+      "text" : "SECURE DELIVER",
+      "width" : 112.7,
+      "x" : 70.8,
+      "y" : 658.7
+    },
+    {
+      "height" : 11,
+      "text" : "SECURE DELIVER",
+      "width" : 105.5,
+      "x" : 724.7,
+      "y" : 72.5
+    },
+    {
+      "category" : "email",
+      "height" : 11,
+      "text" : "no-reply@s-secure.example.com",
+      "width" : 198.3,
+      "x" : 843.5,
+      "y" : 72.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "ヒバリ電機株式会社",
+      "width" : 105.1,
+      "x" : 726.4,
+      "y" : 132.5
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "桐生 遥",
+      "width" : 39,
+      "x" : 836,
+      "y" : 132.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "カガミ商事",
+      "width" : 58.4,
+      "x" : 905.7,
+      "y" : 180.5
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "青柳",
+      "width" : 22.3,
+      "x" : 977.4,
+      "y" : 180.5
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "渡瀬",
+      "width" : 23.2,
+      "x" : 785,
+      "y" : 204.5
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "真壁",
+      "width" : 22.6,
+      "x" : 833.2,
+      "y" : 204.5
+    },
+    {
+      "category" : "urlOrIP",
+      "height" : 11,
+      "text" : "https://files.example.com/d/8f3a2c?user=kiryu",
+      "width" : 279,
+      "x" : 725.1,
+      "y" : 252.5
+    },
+    {
+      "category" : "password",
+      "height" : 11,
+      "text" : "mizuiro-neko",
+      "width" : 77.8,
+      "x" : 725,
+      "y" : 348.5
+    },
+    {
+      "category" : "organization",
+      "height" : 11,
+      "text" : "株式会社カガミ商事",
+      "width" : 107.1,
+      "x" : 724.4,
+      "y" : 444.5
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "青柳 壮介",
+      "width" : 50.5,
+      "x" : 724.8,
+      "y" : 468.5
+    },
+    {
+      "category" : "person",
+      "height" : 11,
+      "text" : "Aoyagi Sosuke",
+      "width" : 87.1,
+      "x" : 786.4,
+      "y" : 468.5
+    },
+    {
+      "category" : "address",
+      "height" : 11,
+      "text" : "京都府京都市下京区烏丸通9-12",
+      "width" : 172.2,
+      "x" : 724.6,
+      "y" : 492.5
+    },
+    {
+      "category" : "phone",
+      "height" : 11,
+      "text" : "075-555-0177",
+      "width" : 86.5,
+      "x" : 760.9,
+      "y" : 516.5
+    }
+  ],
+  "title" : "メール画面風"
+}

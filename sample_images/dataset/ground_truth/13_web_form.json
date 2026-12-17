@@ -1,0 +1,323 @@
+{
+  "image": "images/13_web_form.png",
+  "title": "入力済みのWebフォーム（項目名は隠さない）",
+  "scale": 1,
+  "width": 800,
+  "height": 813,
+  "difficulty_notes": "郵便番号は〒も区切りもない（住所の行が近くにある）",
+  "items": [
+    {
+      "text": "長谷川 美穂",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          63,
+          140,
+          73,
+          20
+        ]
+      ],
+      "id": "13_web_form#1",
+      "category_ja": "人名"
+    },
+    {
+      "text": "ハセガワ ミホ",
+      "category": "person",
+      "tags": [
+        "カタカナ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          63,
+          205,
+          87,
+          20
+        ]
+      ],
+      "id": "13_web_form#2",
+      "category_ja": "人名"
+    },
+    {
+      "text": "株式会社エックスコープ",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          63,
+          271,
+          153,
+          20
+        ]
+      ],
+      "id": "13_web_form#3",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "0312345678",
+      "category": "phone",
+      "tags": [
+        "区切りなし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          63,
+          402,
+          78,
+          20
+        ]
+      ],
+      "id": "13_web_form#4",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "m.hasegawa@ex-corp.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          63,
+          468,
+          220,
+          20
+        ]
+      ],
+      "id": "13_web_form#5",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "1010047",
+      "category": "postal",
+      "tags": [
+        "〒なし",
+        "区切りなし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          63,
+          533,
+          54,
+          20
+        ]
+      ],
+      "id": "13_web_form#6",
+      "category_ja": "郵便番号"
+    },
+    {
+      "text": "東京都千代田区内神田2-15-9 エックスビル",
+      "category": "address",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          63,
+          599,
+          268,
+          20
+        ]
+      ],
+      "id": "13_web_form#7",
+      "category_ja": "住所"
+    },
+    {
+      "text": "4012888888881881",
+      "category": "card",
+      "tags": [
+        "区切りなし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          63,
+          664,
+          124,
+          20
+        ]
+      ],
+      "id": "13_web_form#8",
+      "category_ja": "カード番号"
+    },
+    {
+      "text": "石井",
+      "category": "person",
+      "tags": [
+        "姓のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          105,
+          730,
+          28,
+          20
+        ]
+      ],
+      "id": "13_web_form#9",
+      "category_ja": "人名"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "資料請求フォーム",
+      "reason": "見出し",
+      "boxes": [
+        [
+          52,
+          62,
+          167,
+          30
+        ]
+      ],
+      "id": "13_web_form#n1"
+    },
+    {
+      "text": "お名前",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          52,
+          113,
+          36,
+          17
+        ]
+      ],
+      "id": "13_web_form#n2"
+    },
+    {
+      "text": "フリガナ",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          52,
+          179,
+          48,
+          17
+        ]
+      ],
+      "id": "13_web_form#n3"
+    },
+    {
+      "text": "会社名",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          52,
+          245,
+          36,
+          17
+        ]
+      ],
+      "id": "13_web_form#n4"
+    },
+    {
+      "text": "部署",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          52,
+          310,
+          24,
+          17
+        ]
+      ],
+      "id": "13_web_form#n5"
+    },
+    {
+      "text": "経理部",
+      "reason": "部署名",
+      "boxes": [
+        [
+          63,
+          336,
+          42,
+          20
+        ]
+      ],
+      "id": "13_web_form#n6"
+    },
+    {
+      "text": "電話番号",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          52,
+          376,
+          48,
+          17
+        ]
+      ],
+      "id": "13_web_form#n7"
+    },
+    {
+      "text": "メールアドレス",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          52,
+          441,
+          84,
+          17
+        ]
+      ],
+      "id": "13_web_form#n8"
+    },
+    {
+      "text": "郵便番号",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          52,
+          507,
+          48,
+          17
+        ]
+      ],
+      "id": "13_web_form#n9"
+    },
+    {
+      "text": "住所",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          52,
+          572,
+          24,
+          17
+        ]
+      ],
+      "id": "13_web_form#n10"
+    },
+    {
+      "text": "お支払いカード",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          52,
+          638,
+          84,
+          17
+        ]
+      ],
+      "id": "13_web_form#n11"
+    },
+    {
+      "text": "お問い合わせ内容",
+      "reason": "フォーム項目名",
+      "boxes": [
+        [
+          52,
+          704,
+          96,
+          17
+        ]
+      ],
+      "id": "13_web_form#n12"
+    }
+  ]
+}

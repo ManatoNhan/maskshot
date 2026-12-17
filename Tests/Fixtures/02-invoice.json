@@ -1,0 +1,132 @@
+{
+  "items" : [
+    {
+      "category" : "organization",
+      "height" : 15.2,
+      "text" : "ヒバリ電機株式会社",
+      "width" : 145.8,
+      "x" : 63.1,
+      "y" : 123.5
+    },
+    {
+      "category" : "postalCode",
+      "height" : 11.8,
+      "text" : "〒220-0012",
+      "width" : 74.4,
+      "x" : 61.4,
+      "y" : 156.7
+    },
+    {
+      "category" : "address",
+      "height" : 11.8,
+      "text" : "神奈川県横浜市西区みなとみらい9-9-9",
+      "width" : 233.8,
+      "x" : 60.4,
+      "y" : 176.7
+    },
+    {
+      "category" : "address",
+      "height" : 11.8,
+      "text" : "ベイフロントタワー 21F",
+      "width" : 141.4,
+      "x" : 60.6,
+      "y" : 196.7
+    },
+    {
+      "category" : "person",
+      "height" : 11.8,
+      "text" : "小早川 恵",
+      "width" : 54.5,
+      "x" : 112.1,
+      "y" : 218.7
+    },
+    {
+      "category" : "organization",
+      "height" : 13.5,
+      "text" : "合同会社クラフトリーフ",
+      "width" : 160.5,
+      "x" : 580.4,
+      "y" : 173.1
+    },
+    {
+      "category" : "address",
+      "height" : 11.8,
+      "text" : "東京都世田谷区三軒茶屋9-1-2",
+      "width" : 179.1,
+      "x" : 580.4,
+      "y" : 198.7
+    },
+    {
+      "category" : "phone",
+      "height" : 11.8,
+      "text" : "03-5550-0188",
+      "width" : 95.3,
+      "x" : 618.6,
+      "y" : 218.7
+    },
+    {
+      "category" : "person",
+      "height" : 11.8,
+      "text" : "長谷部",
+      "width" : 37.6,
+      "x" : 619.4,
+      "y" : 258.7
+    },
+    {
+      "category" : "organization",
+      "height" : 11.8,
+      "text" : "ヒバリ電機",
+      "width" : 61.5,
+      "x" : 169.1,
+      "y" : 398.7
+    },
+    {
+      "category" : "person",
+      "height" : 11.8,
+      "text" : "三田村",
+      "width" : 37.3,
+      "x" : 162.4,
+      "y" : 500.7
+    },
+    {
+      "category" : "organization",
+      "height" : 11.8,
+      "text" : "あおぞら台信用金庫",
+      "width" : 114.4,
+      "x" : 61.3,
+      "y" : 676.7
+    },
+    {
+      "height" : 11.8,
+      "text" : "駅前支店",
+      "width" : 50.5,
+      "x" : 180.6,
+      "y" : 676.7
+    },
+    {
+      "category" : "organization",
+      "height" : 11.8,
+      "text" : "ド）クラフトリーフ",
+      "width" : 109.2,
+      "x" : 128.2,
+      "y" : 698.7
+    },
+    {
+      "category" : "creditCard",
+      "height" : 11.8,
+      "text" : "4242 4242 4242 4242",
+      "width" : 146.2,
+      "x" : 215.9,
+      "y" : 742.7
+    },
+    {
+      "category" : "email",
+      "height" : 11.8,
+      "text" : "billing@craftleaf.example.com",
+      "width" : 191.5,
+      "x" : 181.3,
+      "y" : 782.7
+    }
+  ],
+  "title" : "請求書風"
+}

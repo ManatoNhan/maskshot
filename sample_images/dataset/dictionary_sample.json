@@ -1,0 +1,14 @@
+{
+  "_note": "検証用の辞書サンプル。MaskShot の dictionary.json の形式に合わせて読み替えてください（Claude Code に変換を頼めます）。",
+  "always_mask": [
+    {"value": "proj-orca", "type": "string", "category": "custom", "aliases": []},
+    {"value": "ORCA", "type": "string", "category": "custom", "aliases": []},
+    {"value": "CUST-\\d{6}", "type": "regex", "category": "custom", "aliases": []},
+    {"value": "渡辺 健二", "type": "string", "category": "person", "aliases": ["渡邊", "ワタナベ", "K. Watanabe", "Kenji Watanabe", "ナベさん"]},
+    {"value": "株式会社サンプル商事", "type": "string", "category": "organization", "aliases": ["サンプル商事", "サンプルHD"]}
+  ],
+  "never_mask": [
+    {"value": "自分", "type": "string"},
+    {"value": "経理部", "type": "string"}
+  ]
+}

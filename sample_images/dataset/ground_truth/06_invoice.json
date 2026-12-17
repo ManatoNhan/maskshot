@@ -1,0 +1,337 @@
+{
+  "image": "images/06_invoice.png",
+  "title": "請求書（明朝体・口座情報つき）",
+  "scale": 2,
+  "width": 1640,
+  "height": 1060,
+  "difficulty_notes": "口座番号はカテゴリ外（どのカテゴリでも拾えない想定）。拾えなかった場合の扱いを決める材料",
+  "items": [
+    {
+      "text": "株式会社ひまわり堂",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          128,
+          253,
+          324,
+          52
+        ]
+      ],
+      "id": "06_invoice#1",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "吉田 真由美",
+      "category": "person",
+      "tags": [
+        "敬称つき"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          240,
+          325,
+          147,
+          40
+        ]
+      ],
+      "id": "06_invoice#2",
+      "category_ja": "人名"
+    },
+    {
+      "text": "合同会社ブルーライン",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1254,
+          293,
+          258,
+          38
+        ]
+      ],
+      "id": "06_invoice#3",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "〒530-0012",
+      "category": "postal",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1378,
+          334,
+          134,
+          38
+        ]
+      ],
+      "id": "06_invoice#4",
+      "category_ja": "郵便番号"
+    },
+    {
+      "text": "大阪市北区芝田1丁目4番8号",
+      "category": "address",
+      "tags": [
+        "都道府県なし",
+        "漢数字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1185,
+          376,
+          327,
+          38
+        ]
+      ],
+      "id": "06_invoice#5",
+      "category_ja": "住所"
+    },
+    {
+      "text": "06-7178-3320",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1351,
+          418,
+          161,
+          38
+        ]
+      ],
+      "id": "06_invoice#6",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "Liam Carter",
+      "category": "person",
+      "tags": [
+        "ローマ字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1360,
+          459,
+          152,
+          38
+        ]
+      ],
+      "id": "06_invoice#7",
+      "category_ja": "人名"
+    },
+    {
+      "text": "1234567",
+      "category": "custom",
+      "tags": [
+        "口座番号",
+        "カテゴリ外"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          670,
+          833,
+          99,
+          38
+        ]
+      ],
+      "id": "06_invoice#8",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "ゴウドウガイシャ ブルーライン",
+      "category": "organization",
+      "tags": [
+        "カタカナ名義"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          280,
+          875,
+          368,
+          38
+        ]
+      ],
+      "id": "06_invoice#9",
+      "category_ja": "社名・組織名"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "請　求　書",
+      "reason": "見出し",
+      "boxes": [
+        [
+          651,
+          124,
+          338,
+          74
+        ]
+      ],
+      "id": "06_invoice#n1"
+    },
+    {
+      "text": "御中",
+      "reason": "敬称",
+      "boxes": [
+        [
+          488,
+          253,
+          72,
+          52
+        ]
+      ],
+      "id": "06_invoice#n2"
+    },
+    {
+      "text": "請求日：2026年12月15日",
+      "reason": "日付",
+      "boxes": [
+        [
+          1218,
+          251,
+          294,
+          38
+        ]
+      ],
+      "id": "06_invoice#n3"
+    },
+    {
+      "text": "品目",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          496,
+          565,
+          56,
+          40
+        ]
+      ],
+      "id": "06_invoice#n4"
+    },
+    {
+      "text": "数量",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          967,
+          565,
+          56,
+          40
+        ]
+      ],
+      "id": "06_invoice#n5"
+    },
+    {
+      "text": "単価",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          1152,
+          565,
+          56,
+          40
+        ]
+      ],
+      "id": "06_invoice#n6"
+    },
+    {
+      "text": "金額",
+      "reason": "列見出し",
+      "boxes": [
+        [
+          1373,
+          565,
+          56,
+          40
+        ]
+      ],
+      "id": "06_invoice#n7"
+    },
+    {
+      "text": "業務改善コンサルティング（12月分）",
+      "reason": "品目",
+      "boxes": [
+        [
+          150,
+          636,
+          473,
+          40
+        ]
+      ],
+      "id": "06_invoice#n8"
+    },
+    {
+      "text": "300,000",
+      "reason": "金額",
+      "boxes": [
+        [
+          1091,
+          636,
+          102,
+          40
+        ]
+      ],
+      "id": "06_invoice#n9"
+    },
+    {
+      "text": "300,000",
+      "reason": "金額",
+      "boxes": [
+        [
+          1311,
+          636,
+          102,
+          40
+        ]
+      ],
+      "id": "06_invoice#n10"
+    },
+    {
+      "text": "ワークショップ運営",
+      "reason": "品目",
+      "boxes": [
+        [
+          150,
+          706,
+          251,
+          40
+        ]
+      ],
+      "id": "06_invoice#n11"
+    },
+    {
+      "text": "50,000",
+      "reason": "金額",
+      "boxes": [
+        [
+          1091,
+          706,
+          86,
+          40
+        ]
+      ],
+      "id": "06_invoice#n12"
+    },
+    {
+      "text": "100,000",
+      "reason": "金額",
+      "boxes": [
+        [
+          1311,
+          706,
+          102,
+          40
+        ]
+      ],
+      "id": "06_invoice#n13"
+    }
+  ]
+}

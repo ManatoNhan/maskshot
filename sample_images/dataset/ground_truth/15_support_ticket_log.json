@@ -1,0 +1,617 @@
+{
+  "image": "images/15_support_ticket_log.png",
+  "title": "問い合わせチケット＋サーバーログ（等幅・密）",
+  "scale": 1,
+  "width": 1100,
+  "height": 246,
+  "difficulty_notes": "11.5pxの等幅・等倍",
+  "items": [
+    {
+      "text": "サクラ物産株式会社",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          169,
+          13,
+          108,
+          17
+        ]
+      ],
+      "id": "15_support_ticket_log#1",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "松本 大輔",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          58,
+          32,
+          51,
+          17
+        ]
+      ],
+      "id": "15_support_ticket_log#2",
+      "category_ja": "人名"
+    },
+    {
+      "text": "d.matsumoto@sakura-bussan.example.jp",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          118,
+          32,
+          234,
+          17
+        ]
+      ],
+      "id": "15_support_ticket_log#3",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "4111 1111 1111 1111",
+      "category": "card",
+      "tags": [
+        "空白区切り"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          82,
+          51,
+          115,
+          17
+        ]
+      ],
+      "id": "15_support_ticket_log#4",
+      "category_ja": "カード番号"
+    },
+    {
+      "text": "203.0.113.231",
+      "category": "url_ip",
+      "tags": [
+        "IPv4",
+        "ログ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          161,
+          94,
+          90,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#5",
+      "category_ja": "URL・IPアドレス"
+    },
+    {
+      "text": "d75c75bcf5bf77e3ab41aec25630c9fb",
+      "category": "api_key",
+      "tags": [
+        "16進32桁"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          473,
+          94,
+          222,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#6",
+      "category_ja": "APIキー・トークン"
+    },
+    {
+      "text": "203.0.113.15",
+      "category": "url_ip",
+      "tags": [
+        "IPv4",
+        "ログ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          161,
+          111,
+          83,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#7",
+      "category_ja": "URL・IPアドレス"
+    },
+    {
+      "text": "d0da2f10b01d250e7984cff93d025ac6",
+      "category": "api_key",
+      "tags": [
+        "16進32桁"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          466,
+          111,
+          222,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#8",
+      "category_ja": "APIキー・トークン"
+    },
+    {
+      "text": "203.0.113.125",
+      "category": "url_ip",
+      "tags": [
+        "IPv4",
+        "ログ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          161,
+          129,
+          90,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#9",
+      "category_ja": "URL・IPアドレス"
+    },
+    {
+      "text": "8873ecfc7d20abf1d4450d05b4fe1d57",
+      "category": "api_key",
+      "tags": [
+        "16進32桁"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          473,
+          129,
+          222,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#10",
+      "category_ja": "APIキー・トークン"
+    },
+    {
+      "text": "203.0.113.246",
+      "category": "url_ip",
+      "tags": [
+        "IPv4",
+        "ログ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          161,
+          147,
+          90,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#11",
+      "category_ja": "URL・IPアドレス"
+    },
+    {
+      "text": "30e874305f353a85a2086a85db7d00c9",
+      "category": "api_key",
+      "tags": [
+        "16進32桁"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          341,
+          147,
+          222,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#12",
+      "category_ja": "APIキー・トークン"
+    },
+    {
+      "text": "203.0.113.164",
+      "category": "url_ip",
+      "tags": [
+        "IPv4",
+        "ログ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          161,
+          165,
+          90,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#13",
+      "category_ja": "URL・IPアドレス"
+    },
+    {
+      "text": "95790e6fdcf183e325673ef5ab09a95b",
+      "category": "api_key",
+      "tags": [
+        "16進32桁"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          418,
+          165,
+          222,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#14",
+      "category_ja": "APIキー・トークン"
+    },
+    {
+      "text": "203.0.113.75",
+      "category": "url_ip",
+      "tags": [
+        "IPv4",
+        "ログ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          161,
+          183,
+          83,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#15",
+      "category_ja": "URL・IPアドレス"
+    },
+    {
+      "text": "369ad091d36347807f2917b20189066f",
+      "category": "api_key",
+      "tags": [
+        "16進32桁"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          411,
+          183,
+          222,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#16",
+      "category_ja": "APIキー・トークン"
+    },
+    {
+      "text": "d.matsumoto@sakura-bussan.example.jp",
+      "category": "email",
+      "tags": [
+        "ログ内"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          148,
+          200,
+          249,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#17",
+      "category_ja": "メールアドレス"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "#48211",
+      "reason": "チケット番号",
+      "boxes": [
+        [
+          16,
+          13,
+          42,
+          17
+        ]
+      ],
+      "id": "15_support_ticket_log#n1"
+    },
+    {
+      "text": "報告者",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          16,
+          32,
+          36,
+          17
+        ]
+      ],
+      "id": "15_support_ticket_log#n2"
+    },
+    {
+      "text": "優先度: 高",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          370,
+          32,
+          54,
+          17
+        ]
+      ],
+      "id": "15_support_ticket_log#n3"
+    },
+    {
+      "text": "決済カード",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          16,
+          51,
+          60,
+          17
+        ]
+      ],
+      "id": "15_support_ticket_log#n4"
+    },
+    {
+      "text": "2026-12-16T09:10:37Z",
+      "reason": "タイムスタンプ",
+      "boxes": [
+        [
+          16,
+          94,
+          138,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n5"
+    },
+    {
+      "text": "/api/v2/invoices/download",
+      "reason": "リクエストパス",
+      "boxes": [
+        [
+          258,
+          94,
+          173,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n6"
+    },
+    {
+      "text": "401",
+      "reason": "ステータスコード",
+      "boxes": [
+        [
+          702,
+          94,
+          21,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n7"
+    },
+    {
+      "text": "2026-12-16T09:13:33Z",
+      "reason": "タイムスタンプ",
+      "boxes": [
+        [
+          16,
+          111,
+          138,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n8"
+    },
+    {
+      "text": "/api/v2/invoices/download",
+      "reason": "リクエストパス",
+      "boxes": [
+        [
+          251,
+          111,
+          173,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n9"
+    },
+    {
+      "text": "302",
+      "reason": "ステータスコード",
+      "boxes": [
+        [
+          695,
+          111,
+          21,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n10"
+    },
+    {
+      "text": "2026-12-16T09:16:00Z",
+      "reason": "タイムスタンプ",
+      "boxes": [
+        [
+          16,
+          129,
+          138,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n11"
+    },
+    {
+      "text": "/api/v2/invoices/download",
+      "reason": "リクエストパス",
+      "boxes": [
+        [
+          258,
+          129,
+          173,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n12"
+    },
+    {
+      "text": "200",
+      "reason": "ステータスコード",
+      "boxes": [
+        [
+          702,
+          129,
+          21,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n13"
+    },
+    {
+      "text": "2026-12-16T09:19:38Z",
+      "reason": "タイムスタンプ",
+      "boxes": [
+        [
+          16,
+          147,
+          138,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n14"
+    },
+    {
+      "text": "/login",
+      "reason": "リクエストパス",
+      "boxes": [
+        [
+          258,
+          147,
+          42,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n15"
+    },
+    {
+      "text": "200",
+      "reason": "ステータスコード",
+      "boxes": [
+        [
+          570,
+          147,
+          21,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n16"
+    },
+    {
+      "text": "2026-12-16T09:22:23Z",
+      "reason": "タイムスタンプ",
+      "boxes": [
+        [
+          16,
+          165,
+          138,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n17"
+    },
+    {
+      "text": "/account/settings",
+      "reason": "リクエストパス",
+      "boxes": [
+        [
+          258,
+          165,
+          118,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n18"
+    },
+    {
+      "text": "401",
+      "reason": "ステータスコード",
+      "boxes": [
+        [
+          646,
+          165,
+          21,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n19"
+    },
+    {
+      "text": "2026-12-16T09:25:22Z",
+      "reason": "タイムスタンプ",
+      "boxes": [
+        [
+          16,
+          183,
+          138,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n20"
+    },
+    {
+      "text": "/account/settings",
+      "reason": "リクエストパス",
+      "boxes": [
+        [
+          251,
+          183,
+          118,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n21"
+    },
+    {
+      "text": "200",
+      "reason": "ステータスコード",
+      "boxes": [
+        [
+          639,
+          183,
+          21,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n22"
+    },
+    {
+      "text": "User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 15_2) AppleWebKit/605.1.15",
+      "reason": "ユーザーエージェント",
+      "boxes": [
+        [
+          16,
+          218,
+          533,
+          14
+        ]
+      ],
+      "id": "15_support_ticket_log#n23"
+    }
+  ]
+}

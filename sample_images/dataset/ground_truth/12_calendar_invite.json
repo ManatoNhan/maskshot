@@ -1,0 +1,208 @@
+{
+  "image": "images/12_calendar_invite.png",
+  "title": "カレンダーの予定（会議URL・パスコード・参加者）",
+  "scale": 2,
+  "width": 1520,
+  "height": 776,
+  "difficulty_notes": "",
+  "items": [
+    {
+      "text": "ORCA",
+      "category": "custom",
+      "tags": [
+        "案件コード名"
+      ],
+      "requires_dictionary": true,
+      "boxes": [
+        [
+          130,
+          84,
+          110,
+          58
+        ]
+      ],
+      "id": "12_calendar_invite#1",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "https://zoom.example.com/j/86412345678?pwd=aB3dE9fGh2KLmNoPqR",
+      "category": "url_ip",
+      "tags": [
+        "クエリにpwd"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          90,
+          288,
+          949,
+          40
+        ]
+      ],
+      "id": "12_calendar_invite#2",
+      "category_ja": "URL・IPアドレス"
+    },
+    {
+      "text": "864 1234 5678",
+      "category": "custom",
+      "tags": [
+        "会議ID",
+        "カテゴリ外"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          298,
+          332,
+          184,
+          40
+        ]
+      ],
+      "id": "12_calendar_invite#3",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "739201",
+      "category": "password",
+      "tags": [
+        "数字のみ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          244,
+          377,
+          93,
+          40
+        ]
+      ],
+      "id": "12_calendar_invite#4",
+      "category_ja": "パスワード・認証コード"
+    },
+    {
+      "text": "佐藤 健",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          118,
+          517,
+          90,
+          40
+        ]
+      ],
+      "id": "12_calendar_invite#5",
+      "category_ja": "人名"
+    },
+    {
+      "text": "mika.ito@ex-corp.example.jp",
+      "category": "email",
+      "tags": [
+        "名前なしメール"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          118,
+          561,
+          383,
+          40
+        ]
+      ],
+      "id": "12_calendar_invite#6",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "Kenji Watanabe",
+      "category": "person",
+      "tags": [
+        "ローマ字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          118,
+          606,
+          203,
+          40
+        ]
+      ],
+      "id": "12_calendar_invite#7",
+      "category_ja": "人名"
+    },
+    {
+      "text": "k.watanabe@northwind.example.com",
+      "category": "email",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          343,
+          606,
+          498,
+          40
+        ]
+      ],
+      "id": "12_calendar_invite#8",
+      "category_ja": "メールアドレス"
+    },
+    {
+      "text": "藤田 翔",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          118,
+          651,
+          90,
+          40
+        ]
+      ],
+      "id": "12_calendar_invite#9",
+      "category_ja": "人名"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "2026年12月18日（金）10:00〜11:00",
+      "reason": "日付",
+      "boxes": [
+        [
+          90,
+          148,
+          460,
+          40
+        ]
+      ],
+      "id": "12_calendar_invite#n1"
+    },
+    {
+      "text": "参加者 4人",
+      "reason": "件数",
+      "boxes": [
+        [
+          90,
+          472,
+          134,
+          40
+        ]
+      ],
+      "id": "12_calendar_invite#n2"
+    },
+    {
+      "text": "主催者",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          236,
+          517,
+          84,
+          40
+        ]
+      ],
+      "id": "12_calendar_invite#n3"
+    }
+  ]
+}

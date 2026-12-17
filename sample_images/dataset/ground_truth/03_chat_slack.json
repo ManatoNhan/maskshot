@@ -1,0 +1,318 @@
+{
+  "image": "images/03_chat_slack.png",
+  "title": "ビジネスチャット（表示名・メンション・文中の電話/パスワード）",
+  "scale": 2,
+  "width": 1920,
+  "height": 1040,
+  "difficulty_notes": "",
+  "items": [
+    {
+      "text": "proj-orca",
+      "category": "custom",
+      "tags": [
+        "案件コード名"
+      ],
+      "requires_dictionary": true,
+      "boxes": [
+        [
+          54,
+          168,
+          120,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#1",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "proj-orca",
+      "category": "custom",
+      "tags": [
+        "案件コード名"
+      ],
+      "requires_dictionary": true,
+      "boxes": [
+        [
+          503,
+          26,
+          127,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#2",
+      "category_ja": "ユーザー定義（辞書・カテゴリ外）"
+    },
+    {
+      "text": "佐藤 健",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          572,
+          117,
+          90,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#3",
+      "category_ja": "人名"
+    },
+    {
+      "text": "小林",
+      "category": "person",
+      "tags": [
+        "姓のみ",
+        "さん付け"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          656,
+          162,
+          56,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#4",
+      "category_ja": "人名"
+    },
+    {
+      "text": "090-3321-8876",
+      "category": "phone",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1048,
+          162,
+          190,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#5",
+      "category_ja": "電話番号"
+    },
+    {
+      "text": "Mika Ito",
+      "category": "person",
+      "tags": [
+        "ローマ字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          572,
+          246,
+          110,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#6",
+      "category_ja": "人名"
+    },
+    {
+      "text": "https://drive.example.com/d/1xA9qLmT7vR2/view",
+      "category": "url_ip",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1117,
+          291,
+          655,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#7",
+      "category_ja": "URL・IPアドレス"
+    },
+    {
+      "text": "たかはし",
+      "category": "person",
+      "tags": [
+        "ひらがな表示名"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          572,
+          376,
+          111,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#8",
+      "category_ja": "人名"
+    },
+    {
+      "text": "大和精機",
+      "category": "organization",
+      "tags": [
+        "法人格なし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          572,
+          421,
+          112,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#9",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "Orca#2026!",
+      "category": "password",
+      "tags": [
+        "文中"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          987,
+          465,
+          148,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#10",
+      "category_ja": "パスワード・認証コード"
+    },
+    {
+      "text": "佐藤 健",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          572,
+          550,
+          90,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#11",
+      "category_ja": "人名"
+    },
+    {
+      "text": "たかはし",
+      "category": "person",
+      "tags": [
+        "ひらがな表示名"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          599,
+          595,
+          111,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#12",
+      "category_ja": "人名"
+    },
+    {
+      "text": "高橋",
+      "category": "person",
+      "tags": [
+        "姓のみ",
+        "表記ゆれ"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          882,
+          595,
+          56,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#13",
+      "category_ja": "人名"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "ワークスペース",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          32,
+          30,
+          192,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#n1"
+    },
+    {
+      "text": "10:12",
+      "reason": "時刻",
+      "boxes": [
+        [
+          669,
+          121,
+          60,
+          34
+        ]
+      ],
+      "id": "03_chat_slack#n2"
+    },
+    {
+      "text": "10:15",
+      "reason": "時刻",
+      "boxes": [
+        [
+          688,
+          250,
+          60,
+          34
+        ]
+      ],
+      "id": "03_chat_slack#n3"
+    },
+    {
+      "text": "10:21",
+      "reason": "時刻",
+      "boxes": [
+        [
+          689,
+          380,
+          60,
+          34
+        ]
+      ],
+      "id": "03_chat_slack#n4"
+    },
+    {
+      "text": "10:24",
+      "reason": "時刻",
+      "boxes": [
+        [
+          669,
+          554,
+          60,
+          34
+        ]
+      ],
+      "id": "03_chat_slack#n5"
+    },
+    {
+      "text": "メッセージを送信",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          502,
+          714,
+          223,
+          40
+        ]
+      ],
+      "id": "03_chat_slack#n6"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "image": "images/25_contract_pdf_like.png",
+  "title": "契約書（PDF風・明朝体・甲乙）",
+  "scale": 2,
+  "width": 1640,
+  "height": 804,
+  "difficulty_notes": "",
+  "items": [
+    {
+      "text": "株式会社エックスコープ",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          152,
+          248,
+          306,
+          40
+        ]
+      ],
+      "id": "25_contract_pdf_like#1",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "森下 亮",
+      "category": "person",
+      "tags": [
+        "個人事業主"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          780,
+          248,
+          91,
+          40
+        ]
+      ],
+      "id": "25_contract_pdf_like#2",
+      "category_ja": "人名"
+    },
+    {
+      "text": "東京都千代田区内神田二丁目15番9号",
+      "category": "address",
+      "tags": [
+        "漢数字"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          204,
+          542,
+          431,
+          38
+        ]
+      ],
+      "id": "25_contract_pdf_like#3",
+      "category_ja": "住所"
+    },
+    {
+      "text": "株式会社エックスコープ",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          204,
+          583,
+          284,
+          38
+        ]
+      ],
+      "id": "25_contract_pdf_like#4",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "長尾 正人",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          360,
+          625,
+          111,
+          38
+        ]
+      ],
+      "id": "25_contract_pdf_like#5",
+      "category_ja": "人名"
+    },
+    {
+      "text": "東京都調布市布田4-22-1-305",
+      "category": "address",
+      "tags": [
+        "部屋番号つき"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          767,
+          542,
+          334,
+          38
+        ]
+      ],
+      "id": "25_contract_pdf_like#6",
+      "category_ja": "住所"
+    },
+    {
+      "text": "森下 亮",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          767,
+          583,
+          85,
+          38
+        ]
+      ],
+      "id": "25_contract_pdf_like#7",
+      "category_ja": "人名"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "業務委託契約書",
+      "reason": "見出し",
+      "boxes": [
+        [
+          666,
+          140,
+          308,
+          62
+        ]
+      ],
+      "id": "25_contract_pdf_like#n1"
+    },
+    {
+      "text": "次のとおり業務委託契約（以下「本契約」という。）を締結する。",
+      "reason": "定型文",
+      "boxes": [
+        [
+          1228,
+          248,
+          252,
+          40
+        ],
+        [
+          152,
+          293,
+          574,
+          40
+        ]
+      ],
+      "id": "25_contract_pdf_like#n2"
+    },
+    {
+      "text": "第1条（目的）",
+      "reason": "条項見出し",
+      "boxes": [
+        [
+          152,
+          366,
+          167,
+          40
+        ]
+      ],
+      "id": "25_contract_pdf_like#n3"
+    },
+    {
+      "text": "第2条（委託料）",
+      "reason": "条項見出し",
+      "boxes": [
+        [
+          152,
+          439,
+          198,
+          40
+        ]
+      ],
+      "id": "25_contract_pdf_like#n4"
+    },
+    {
+      "text": "委託料は月額金500,000円（消費税別）とする。",
+      "reason": "金額",
+      "boxes": [
+        [
+          378,
+          439,
+          607,
+          40
+        ]
+      ],
+      "id": "25_contract_pdf_like#n5"
+    },
+    {
+      "text": "代表取締役",
+      "reason": "役職",
+      "boxes": [
+        [
+          204,
+          625,
+          130,
+          38
+        ]
+      ],
+      "id": "25_contract_pdf_like#n6"
+    }
+  ]
+}

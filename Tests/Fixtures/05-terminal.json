@@ -1,0 +1,101 @@
+{
+  "items" : [
+    {
+      "category" : "apiKey",
+      "height" : 24.5,
+      "text" : "sk-proj-Ab3dEf6hIj9kLm2nOp5qRs8t",
+      "width" : 533.8,
+      "x" : 303.8,
+      "y" : 163.5
+    },
+    {
+      "category" : "apiKey",
+      "height" : 24.5,
+      "text" : "ghp_a1B2c3D4e5F6g7H8i9J0k1L2m3N4o5P6",
+      "width" : 603.4,
+      "x" : 268.8,
+      "y" : 219.5
+    },
+    {
+      "category" : "apiKey",
+      "height" : 24.5,
+      "text" : "AKIAIOSFODNN7EXAMPLE",
+      "width" : 334.9,
+      "x" : 351.9,
+      "y" : 275.5
+    },
+    {
+      "category" : "apiKey",
+      "height" : 24.5,
+      "text" : "xoxb-123456789012-AbCdEfGhIjKl",
+      "width" : 503.1,
+      "x" : 318.8,
+      "y" : 331.5
+    },
+    {
+      "category" : "password",
+      "height" : 24.5,
+      "text" : "tsubame77",
+      "width" : 147.8,
+      "x" : 252.1,
+      "y" : 387.5
+    },
+    {
+      "category" : "urlOrIP",
+      "height" : 24.5,
+      "text" : "192.168.24.17",
+      "width" : 214.2,
+      "x" : 185.7,
+      "y" : 443.5
+    },
+    {
+      "category" : "person",
+      "height" : 24.5,
+      "text" : "Hayato Kisaragi",
+      "width" : 249.9,
+      "x" : 49.9,
+      "y" : 611.5
+    },
+    {
+      "category" : "email",
+      "height" : 24.5,
+      "text" : "hayato@example.com",
+      "width" : 299.4,
+      "x" : 337.2,
+      "y" : 611.5
+    },
+    {
+      "category" : "person",
+      "height" : 24.5,
+      "text" : "miyabi shiraishi",
+      "width" : 267.1,
+      "x" : 49.5,
+      "y" : 667.5
+    },
+    {
+      "category" : "email",
+      "height" : 24.5,
+      "text" : "miyabi@example.com",
+      "width" : 300.6,
+      "x" : 352.9,
+      "y" : 667.5
+    },
+    {
+      "category" : "urlOrIP",
+      "height" : 24.5,
+      "text" : "https://api.example.com/v1/health",
+      "width" : 551.1,
+      "x" : 404.7,
+      "y" : 723.5
+    },
+    {
+      "category" : "urlOrIP",
+      "height" : 24.5,
+      "text" : "10.20.30.40",
+      "width" : 180.8,
+      "x" : 455.4,
+      "y" : 835.5
+    }
+  ],
+  "title" : "ターミナル"
+}

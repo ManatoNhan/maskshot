@@ -1,0 +1,148 @@
+{
+  "image": "images/23_notifications.png",
+  "title": "デスクトップの通知バナー",
+  "scale": 2,
+  "width": 1800,
+  "height": 840,
+  "difficulty_notes": "背景がグラデーション、半透明のバナー",
+  "items": [
+    {
+      "text": "高橋 美咲",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1008,
+          115,
+          110,
+          38
+        ]
+      ],
+      "id": "23_notifications#1",
+      "category_ja": "人名"
+    },
+    {
+      "text": "ABCテクノ",
+      "category": "organization",
+      "tags": [
+        "略称"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1242,
+          157,
+          126,
+          38
+        ]
+      ],
+      "id": "23_notifications#2",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "株式会社ひまわり堂",
+      "category": "organization",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1008,
+          377,
+          234,
+          38
+        ]
+      ],
+      "id": "23_notifications#3",
+      "category_ja": "社名・組織名"
+    },
+    {
+      "text": "吉田 真由美",
+      "category": "person",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1248,
+          377,
+          136,
+          38
+        ]
+      ],
+      "id": "23_notifications#4",
+      "category_ja": "人名"
+    },
+    {
+      "text": "品川区大崎1-11-2 ゲートシティ大崎 18F",
+      "category": "address",
+      "tags": [
+        "都道府県なし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          1086,
+          555,
+          467,
+          38
+        ]
+      ],
+      "id": "23_notifications#5",
+      "category_ja": "住所"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "メッセージ",
+      "reason": "アプリ名",
+      "boxes": [
+        [
+          1008,
+          80,
+          110,
+          32
+        ]
+      ],
+      "id": "23_notifications#n1"
+    },
+    {
+      "text": "メール",
+      "reason": "アプリ名",
+      "boxes": [
+        [
+          1008,
+          300,
+          66,
+          32
+        ]
+      ],
+      "id": "23_notifications#n2"
+    },
+    {
+      "text": "カレンダー",
+      "reason": "アプリ名",
+      "boxes": [
+        [
+          1008,
+          478,
+          110,
+          32
+        ]
+      ],
+      "id": "23_notifications#n3"
+    },
+    {
+      "text": "10分後：【定例】",
+      "reason": "予定名",
+      "boxes": [
+        [
+          1008,
+          514,
+          200,
+          38
+        ]
+      ],
+      "id": "23_notifications#n4"
+    }
+  ]
+}

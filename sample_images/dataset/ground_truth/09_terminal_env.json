@@ -1,0 +1,256 @@
+{
+  "image": "images/09_terminal_env.png",
+  "title": "ターミナル（.env・接続文字列・JWT）",
+  "scale": 2,
+  "width": 2000,
+  "height": 902,
+  "difficulty_notes": "キーはすべてランダム生成のダミー。JWTは折り返して2行以上にまたがる",
+  "items": [
+    {
+      "text": "sk-proj-FkVZ7DSYLvC5UC6zyEX4fYgiRgyPtuHzZcAQ6PMLWkq7oGjP",
+      "category": "api_key",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          227,
+          211,
+          728,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#1",
+      "category_ja": "APIキー・トークン"
+    },
+    {
+      "text": "ghp_CGcsoP1wiiFrT5ZAfFtqv1kju2VmtYsxgDbZ",
+      "category": "api_key",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          201,
+          253,
+          520,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#2",
+      "category_ja": "APIキー・トークン"
+    },
+    {
+      "text": "xoxb-769907365848-4757380274118-wcMEnBAlLB5C2l8ntjZ0YRpZ",
+      "category": "api_key",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          240,
+          294,
+          728,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#3",
+      "category_ja": "APIキー・トークン"
+    },
+    {
+      "text": "AKIALLURTH736ZSTSL5P",
+      "category": "api_key",
+      "tags": [],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          266,
+          336,
+          260,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#4",
+      "category_ja": "APIキー・トークン"
+    },
+    {
+      "text": "mMJlXPkJOK1hL6htQHoyL3z2SwqppW0nEGVfD3Pk",
+      "category": "api_key",
+      "tags": [
+        "プレフィックスなし"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          318,
+          378,
+          520,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#5",
+      "category_ja": "APIキー・トークン"
+    },
+    {
+      "text": "Rk7#vQ2mz",
+      "category": "password",
+      "tags": [
+        "接続文字列内"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          461,
+          419,
+          117,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#6",
+      "category_ja": "パスワード・認証コード"
+    },
+    {
+      "text": "10.20.3.14",
+      "category": "url_ip",
+      "tags": [
+        "IPv4"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          591,
+          419,
+          130,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#7",
+      "category_ja": "URL・IPアドレス"
+    },
+    {
+      "text": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.NtdhOMBc5flkp1hHDiH1OUX2jPZJdTVIqauLxxfRa392AeeVYQLOr1.mNZHivoN_yakuFeVnxBkeuyQ_dgwXDdHDfQ_zChevfx",
+      "category": "api_key",
+      "tags": [
+        "JWT",
+        "折り返し"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          422,
+          544,
+          1534,
+          38
+        ],
+        [
+          32,
+          586,
+          221,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#8",
+      "category_ja": "APIキー・トークン"
+    },
+    {
+      "text": "Ryo Fujimoto",
+      "category": "person",
+      "tags": [
+        "JSON内"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          318,
+          627,
+          156,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#9",
+      "category_ja": "人名"
+    },
+    {
+      "text": "r.fujimoto@example.com",
+      "category": "email",
+      "tags": [
+        "JSON内"
+      ],
+      "requires_dictionary": false,
+      "boxes": [
+        [
+          643,
+          627,
+          286,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#10",
+      "category_ja": "メールアドレス"
+    }
+  ],
+  "negatives": [
+    {
+      "text": "zsh — 120×32",
+      "reason": "UIラベル",
+      "boxes": [
+        [
+          150,
+          14,
+          165,
+          34
+        ]
+      ],
+      "id": "09_terminal_env#n1"
+    },
+    {
+      "text": "NODE_ENV=production",
+      "reason": "設定値",
+      "boxes": [
+        [
+          32,
+          128,
+          247,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#n2"
+    },
+    {
+      "text": "PORT=3000",
+      "reason": "設定値",
+      "boxes": [
+        [
+          32,
+          170,
+          117,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#n3"
+    },
+    {
+      "text": "v20.11.1",
+      "reason": "バージョン番号",
+      "boxes": [
+        [
+          32,
+          752,
+          104,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#n4"
+    },
+    {
+      "text": "/Users/dev/projects/crm-sync",
+      "reason": "ファイルパス",
+      "boxes": [
+        [
+          32,
+          835,
+          364,
+          38
+        ]
+      ],
+      "id": "09_terminal_env#n5"
+    }
+  ]
+}
