@@ -35,6 +35,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, NSWind
         setUpMainMenu()
         setUpStatusItem()
         registerHotKeys()
+        chooseDefaultLLMBackend()
 
         settings.$shortcuts
             .dropFirst()
@@ -87,6 +88,22 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, NSWind
             DispatchQueue.main.async { self.openSetup() }
         } else if !PermissionGuide.hasScreenCaptureAccess {
             DispatchQueue.main.async { PermissionGuide.showGuide() }
+        }
+    }
+
+    /// LLM 判定に使うものを、まだ選んでいなければ決める：Ollama が動いていれば Ollama、なければ Apple Intelligence。
+    /// どちらも使えなければ決めずにおく（後で Ollama を入れたときに、そちらを使えるように）
+    private func chooseDefaultLLMBackend() {
+        guard !settings.hasChosenLLMBackend else { return }
+        let config = settings.llmConfig
+        Task { @MainActor in
+            let models = await SetupModel.ollamaModels(config: config)
+            guard !self.settings.hasChosenLLMBackend else { return }
+            if models != nil {
+                self.settings.llmBackend = .ollama
+            } else if AppleLLM.isAvailable {
+                self.settings.llmBackend = .apple
+            }
         }
     }
 
@@ -286,8 +303,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate, NSWind
         }
         // 範囲を選んでいるあいだに、LLM をメモリに読み込ませておく（画面の内容は送らない）
         if settings.usesLLM {
-            let config = settings.llmConfig
-            Task.detached(priority: .utility) { await LLMClient.shared.warmUp(config) }
+            if settings.llmBackend == .apple {
+                AppleLLM.warmUp()
+            } else {
+                let config = settings.llmConfig
+                Task.detached(priority: .utility) { await LLMClient.shared.warmUp(config) }
+            }
         }
         let url: URL
         do {

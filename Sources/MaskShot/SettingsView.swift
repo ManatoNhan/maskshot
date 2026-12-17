@@ -106,8 +106,21 @@ struct SettingsView: View {
             }
 
             Section("LLM 判定（人名・社名・住所）") {
-                Toggle("ローカル LLM で判定する", isOn: $settings.llmEnabled)
+                Toggle("LLM で判定する", isOn: $settings.llmEnabled)
                 if settings.llmEnabled {
+                    Picker("使うもの", selection: $settings.llmBackend) {
+                        ForEach(LLMBackend.allCases, id: \.self) { Text($0.displayName).tag($0) }
+                    }
+                }
+                if settings.llmEnabled && settings.llmBackend == .apple {
+                    if let reason = AppleLLM.unavailableReason {
+                        Text("⚠️ \(reason)。使えないあいだは、規則と辞書だけで検出します。")
+                            .font(.caption).foregroundStyle(.orange)
+                    } else {
+                        Text("Mac の中で動きます。画面の文字を外に送りません。").font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+                if settings.llmEnabled && settings.llmBackend == .ollama {
                     TextField("エンドポイント", text: $settings.llmEndpoint)
                     if settings.llmConfig.chatURL == nil {
                         Text("URL の形が正しくありません。").font(.caption).foregroundStyle(.red)

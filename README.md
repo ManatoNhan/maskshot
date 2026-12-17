@@ -170,10 +170,21 @@ python3 scripts/score_ink.py sample_images sample_images/predictions_v2/qwen3.6-
 
 | モデル（辞書なし・24 を除く） | 初見 | 直した後 | 誤検出 | LLM 平均 |
 | --- | --- | --- | --- | --- |
-| qwen3.6:27b | 91% | 98% | 9 | 約 11 秒 |
-| qwen3:8b | 90% | 93% | 10 | 約 7 秒 |
-| qwen3:4b | 88% | 92% | 36 | 約 6 秒 |
-| Apple（端末内） | 87% | 90% | 17 | 約 4 秒 |
+| qwen3.6:27b | 91% | 98% | 2 | 約 11 秒 |
+| qwen3:8b | 90% | 93% | 3 | 約 7 秒 |
+| qwen3:4b | 88% | 93% | 35 | 約 6 秒 |
+| Apple Intelligence（端末内） | 87% | 90% | 11 | 約 4 秒 |
+
+「直した後」は、見落としを見て規則・指示文を直し、部署名を隠さないようにした後の数字（初見ではない）。
+
+## Apple Intelligence（端末内）での判定（2026-12-17）
+
+設定の「LLM 判定」→「使うもの」で、Ollama と Apple Intelligence を切り替えられる。Apple Intelligence はインストール不要で速く、Mac の中で動く（外に送らない）。macOS 26 以降で、Apple Intelligence がオンのときだけ使える。
+
+- 初期値：まだ選んでいなければ、起動時に Ollama が動いているか確かめ、動いていれば Ollama、なければ Apple Intelligence にする（どちらも使えなければ決めずにおく）
+- 指示文と返す形は Ollama と同じ。文脈が 8,192 トークンなので、1 回に送るのは 40 行まで
+- FoundationModels は弱くリンクしているので、macOS 15 でも起動できる（そのときは Apple Intelligence を選べても「使えません」と出る）
+- セットアップの確認で、使えるかどうかと理由を表示する。Ollama が動いていないときは「Ollama なしで使う」ボタンを出す
 
 ## M5 検出率の評価
 

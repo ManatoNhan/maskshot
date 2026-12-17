@@ -588,17 +588,18 @@ final class EditorWindowController: NSWindowController, NSWindowDelegate, Editor
             return
         }
         let config = settings.llmConfig
+        let backend = settings.llmBackend
         let input = LLMProtocol.inputLines(lines, known: knownFindings)
         let dict = dictionary.effective
         let hints = dict.hints
         let enabled = settings.enabledCategories
-        panelModel.isRemoteLLM = !config.isLocal
+        panelModel.isRemoteLLM = settings.sendsOutside
         panelModel.llmStatus = .running
         let started = Date()
         llmTask = Task { @MainActor [weak self] in
             var found = 0
             do {
-                try await LLMClient.shared.classify(lines: input, hints: hints, config: config) { items in
+                let onItems: @Sendable ([LLMItem]) async -> Void = { items in
                     await MainActor.run {
                         guard let self, !self.finished, !Task.isCancelled else { return }
                         for item in items where enabled.contains(item.category) {
@@ -609,12 +610,17 @@ final class EditorWindowController: NSWindowController, NSWindowDelegate, Editor
                         }
                     }
                 }
+                switch backend {
+                case .ollama: try await LLMClient.shared.classify(lines: input, hints: hints, config: config, onItems: onItems)
+                case .apple: try await AppleLLM.classify(lines: input, hints: hints, onItems: onItems)
+                }
                 guard let self, !self.finished, !Task.isCancelled else { return }
                 self.panelModel.llmStatus = .done(found: found)
             } catch {
                 guard let self, !self.finished, !Task.isCancelled else { return }
                 self.panelModel.llmStatus = .failed(
-                    reason: (error as? LLMError)?.message ?? "問い合わせに失敗しました", partial: found > 0)
+                    reason: (error as? LLMError)?.message ?? (error as? AppleLLM.Failure)?.message ?? "問い合わせに失敗しました",
+                    partial: found > 0)
             }
             let seconds = Date().timeIntervalSince(started)
             Log.app.info("LLM 判定：\(input.count) 行・候補 \(found) 件・\(seconds, format: .fixed(precision: 1)) 秒")

@@ -25,6 +25,7 @@ final class SetupModel: ObservableObject {
     @Published var screenCapture = PermissionGuide.hasScreenCaptureAccess
     @Published var ollama: OllamaState = .checking
     @Published var pull: PullState = .idle
+    @Published var appleUnavailableReason: String? = AppleLLM.unavailableReason
 
     let settings: AppSettings
     let memoryGB: Int
@@ -66,25 +67,33 @@ final class SetupModel: ObservableObject {
 
     func refresh() {
         screenCapture = PermissionGuide.hasScreenCaptureAccess
+        appleUnavailableReason = AppleLLM.unavailableReason
         let config = settings.llmConfig
-        guard config.isLocal, let base = config.ollamaBaseURL else {
+        guard config.isLocal, config.ollamaBaseURL != nil else {
             ollama = .remote
             return
         }
         ollama = .checking
         Task {
-            var request = URLRequest(url: base.appendingPathComponent("api/tags"), timeoutInterval: 3)
-            request.httpMethod = "GET"
-            do {
-                let (data, response) = try await session.data(for: request)
-                guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw URLError(.badServerResponse) }
-                struct Tags: Decodable { struct Model: Decodable { let name: String }; let models: [Model] }
-                let tags = try JSONDecoder().decode(Tags.self, from: data)
-                ollama = .running(models: tags.models.map(\.name).sorted())
-            } catch {
+            if let models = await Self.ollamaModels(config: config) {
+                ollama = .running(models: models)
+            } else {
                 ollama = .notRunning
             }
         }
+    }
+
+    /// この Mac の Ollama に入っているモデル。Ollama が動いていなければ nil（送り先がこの Mac 以外なら確かめない）
+    static func ollamaModels(config: LLMConfig) async -> [String]? {
+        guard config.isLocal, let base = config.ollamaBaseURL else { return nil }
+        let c = URLSessionConfiguration.ephemeral
+        c.connectionProxyDictionary = [:]
+        var request = URLRequest(url: base.appendingPathComponent("api/tags"), timeoutInterval: 3)
+        request.httpMethod = "GET"
+        guard let (data, response) = try? await URLSession(configuration: c).data(for: request),
+              (response as? HTTPURLResponse)?.statusCode == 200 else { return nil }
+        struct Tags: Decodable { struct Model: Decodable { let name: String }; let models: [Model] }
+        return (try? JSONDecoder().decode(Tags.self, from: data))?.models.map(\.name).sorted()
     }
 
     /// Ollama にモデルをダウンロードさせる（送るのはモデル名だけ）
@@ -158,16 +167,26 @@ struct SetupView: View {
                 }
             }
 
-            Section("2. 人名・社名・住所の判定（ローカル LLM）") {
+            Section("2. 人名・社名・住所の判定（LLM）") {
                 if !settings.llmEnabled || !settings.autoMask {
                     Text("設定で LLM 判定が OFF になっています。メールアドレスや電話番号などは、LLM なしでも検出します。")
                         .font(.callout).foregroundStyle(.secondary)
                         .fixedSize(horizontal: false, vertical: true)
                 } else {
-                    LabeledContent("この Mac のメモリ") {
-                        Text("\(model.memoryGB) GB　おすすめのモデル：\(model.recommended)")
+                    Picker("使うもの", selection: $settings.llmBackend) {
+                        ForEach(LLMBackend.allCases, id: \.self) { Text($0.displayName).tag($0) }
                     }
-                    ollamaRows
+                    Text("Apple Intelligence はインストール不要で速く、Ollama は少し時間がかかるぶん見落としが少なめです。")
+                        .font(.caption).foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                    switch settings.llmBackend {
+                    case .apple: appleRows
+                    case .ollama:
+                        LabeledContent("この Mac のメモリ") {
+                            Text("\(model.memoryGB) GB　おすすめのモデル：\(model.recommended)")
+                        }
+                        ollamaRows
+                    }
                 }
             }
         }
@@ -183,6 +202,17 @@ struct SetupView: View {
         }
     }
 
+    @ViewBuilder private var appleRows: some View {
+        if let reason = model.appleUnavailableReason {
+            status(false, reason)
+            Text("使えないあいだは、メールアドレスや電話番号などの規則と辞書だけで検出します。Ollama に切り替えることもできます。")
+                .font(.caption).foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+        } else {
+            status(true, "Apple Intelligence が使えます（Mac の中で動き、外には送りません）")
+        }
+    }
+
     @ViewBuilder private var ollamaRows: some View {
         switch model.ollama {
         case .checking:
@@ -192,6 +222,9 @@ struct SetupView: View {
                 .font(.callout).foregroundStyle(.secondary)
         case .notRunning:
             status(false, "Ollama に接続できません")
+            if model.appleUnavailableReason == nil {
+                Button("Ollama なしで使う（Apple Intelligence にする）") { settings.llmBackend = .apple }
+            }
             Text("Ollama をインストールして起動してください。インストール後はメニューバーに Ollama のアイコンが出ます。")
                 .font(.caption).foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)

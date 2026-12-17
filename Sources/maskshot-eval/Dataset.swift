@@ -2,9 +2,6 @@ import CoreGraphics
 import Foundation
 import MaskShotCore
 import MaskShotEvaluation
-#if canImport(FoundationModels)
-import FoundationModels
-#endif
 
 /// 外部の画像セット（sample_images/dataset の形式）を解析し、採用候補の矩形を
 /// `<out>/<実行名>/<画像ID>.json` に書き出す。採点は sample_images/scripts/score.py で行う。
@@ -108,53 +105,9 @@ enum DatasetRun {
     }
 
     static func appleClassifier() -> Classifier? {
-        #if canImport(FoundationModels)
-        if #available(macOS 26, *), SystemLanguageModel.default.isAvailable {
-            return Classifier(name: "apple") { lines, hints, onItems in try await AppleClassifier.classify(lines, hints, onItems) }
+        guard AppleLLM.isAvailable else { return nil }
+        return Classifier(name: "apple") { lines, hints, onItems in
+            try await AppleLLM.classify(lines: lines, hints: hints, onItems: onItems)
         }
-        #endif
-        return nil
     }
 }
-
-#if canImport(FoundationModels)
-/// Apple の端末内モデル（Foundation Models）で、Ollama と同じ指示文・同じ形の JSON を返させる
-@available(macOS 26, *)
-enum AppleClassifier {
-    /// 文脈は 8,192 トークン。指示文・出力の分を残して、1 回に送る行を減らす
-    static let linesPerRequest = 40
-
-    static let schema: GenerationSchema = {
-        let list = DynamicGenerationSchema(arrayOf: DynamicGenerationSchema(type: String.self))
-        func props() -> [DynamicGenerationSchema.Property] {
-            ["person", "organization", "address"].map { .init(name: $0, schema: list) }
-        }
-        let uncertain = DynamicGenerationSchema(name: "Uncertain", properties: props())
-        let root = DynamicGenerationSchema(name: "Findings", properties: props() + [.init(name: "uncertain", schema: uncertain)])
-        return try! GenerationSchema(root: root, dependencies: [])
-    }()
-
-    static func classify(_ lines: [String], _ hints: [String],
-                         _ onItems: @escaping @Sendable ([LLMItem]) async -> Void) async throws {
-        var failures: [String] = []
-        for start in stride(from: 0, to: lines.count, by: linesPerRequest) {
-            var prompt = lines[start..<min(start + linesPerRequest, lines.count)].joined(separator: "\n")
-            if !hints.isEmpty { prompt += "\n\n（参考：次の語は機微情報として登録済み。似た表記も探す：" + hints.joined(separator: "、") + "）" }
-            let session = LanguageModelSession(instructions: LLMProtocol.systemPrompt)
-            do {
-                let r = try await session.respond(to: prompt, schema: schema,
-                                                  options: GenerationOptions(samplingMode: .greedy, maximumResponseTokens: 2000))
-                var parser = LLMStreamParser()
-                let items = parser.feed(r.content.jsonString)
-                if !items.isEmpty { await onItems(items) }
-            } catch {
-                // 1 回分が断られても、残りの行は続ける
-                failures.append(String(describing: error).components(separatedBy: "(").first ?? "error")
-            }
-        }
-        if !failures.isEmpty { throw AppleError(message: "\(failures.count) 回失敗: " + Set(failures).sorted().joined(separator: "・")) }
-    }
-
-    struct AppleError: Error, CustomStringConvertible { var message: String; var description: String { message } }
-}
-#endif

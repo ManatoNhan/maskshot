@@ -21,6 +21,7 @@ final class AppSettings: ObservableObject {
         static let autoMask = "autoMask"
         static let disabledCategories = "disabledCategories"
         static let llmEnabled = "llmEnabled"
+        static let llmBackend = "llmBackend"
         static let llmEndpoint = "llmEndpoint"
         static let llmModel = "llmModel"
         static let llmTimeout = "llmTimeout"
@@ -45,6 +46,9 @@ final class AppSettings: ObservableObject {
         didSet { defaults.set(disabledCategories.map(\.rawValue).sorted(), forKey: Key.disabledCategories) }
     }
     @Published var llmEnabled: Bool { didSet { defaults.set(llmEnabled, forKey: Key.llmEnabled) } }
+    /// LLM 判定に使うもの。未設定なら起動時に決める（Ollama が動いていれば Ollama、なければ Apple Intelligence）
+    @Published var llmBackend: LLMBackend { didSet { defaults.set(llmBackend.rawValue, forKey: Key.llmBackend) } }
+    var hasChosenLLMBackend: Bool { defaults.string(forKey: Key.llmBackend) != nil }
     @Published var llmEndpoint: String { didSet { defaults.set(llmEndpoint, forKey: Key.llmEndpoint) } }
     @Published var llmModel: String { didSet { defaults.set(llmModel, forKey: Key.llmModel) } }
     @Published var llmTimeout: Double { didSet { defaults.set(llmTimeout, forKey: Key.llmTimeout) } }
@@ -80,6 +84,8 @@ final class AppSettings: ObservableObject {
     }
 
     var enabledCategories: Set<CandidateCategory> { Set(CandidateCategory.allCases).subtracting(disabledCategories) }
+    /// 画面の文字をこの Mac の外に送る設定か（Apple Intelligence は端末内なので送らない）
+    var sendsOutside: Bool { llmBackend == .ollama && !llmConfig.isLocal }
     var llmConfig: LLMConfig { LLMConfig(endpoint: llmEndpoint, model: llmModel, timeout: llmTimeout) }
     /// LLM が受け持つカテゴリが 1 つでも有効なときだけ問い合わせる
     var usesLLM: Bool {
@@ -120,6 +126,7 @@ final class AppSettings: ObservableObject {
         disabledCategories = Set((defaults.stringArray(forKey: Key.disabledCategories) ?? [])
             .compactMap(CandidateCategory.init(rawValue:)))
         llmEnabled = defaults.object(forKey: Key.llmEnabled) as? Bool ?? true
+        llmBackend = defaults.string(forKey: Key.llmBackend).flatMap(LLMBackend.init(rawValue:)) ?? .ollama
         llmEndpoint = defaults.string(forKey: Key.llmEndpoint) ?? LLMConfig.defaultEndpoint
         // 未設定なら、この Mac のメモリに合うモデル（16GB なら qwen3:8b）
         llmModel = defaults.string(forKey: Key.llmModel) ?? LLMConfig.recommendedModel
