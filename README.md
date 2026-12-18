@@ -16,19 +16,36 @@
 | M6 スクロール撮影（範囲選択、自動／手動、つなぎ合わせ、分割 OCR） | 実装済み・実際の画面での確認待ち |
 | 追加機能（画像・PDF を開く、共有の辞書、セットアップの確認、枠、種類の記入、前回の範囲で撮影） | 実装済み・実際の画面での確認待ち（2026-12-17） |
 
-## ビルド
+## 入れ方
 
-Xcode は不要（Command Line Tools の Swift 6 でビルドできる）。
+Apple シリコンの Mac・macOS 15 以降。LLM での判定には、Apple Intelligence（macOS 26 以降）か Ollama を使う（どちらもなければ、規則だけで検出する）。
+
+### ビルド済みのアプリを使う（ふつうはこちら）
+
+1. [Releases](https://github.com/ManatoNhan/maskshot/releases) から `MaskShot-<版>.zip` をダウンロードして開き、`MaskShot.app` を「アプリケーション」フォルダに移す
+2. `MaskShot.app` を開く。Apple の正式な署名（公証）がないため、初回は「開発元を確認できない」という警告が出て開けない
+3. 「システム設定」→「プライバシーとセキュリティ」を開き、下のほうの「“MaskShot”は開発元を確認できないため、使用がブロックされました」の横の「このまま開く」を押す（パスワードを聞かれる）。次からはふつうに開ける
+4. 初めて撮影するときに「画面収録」の許可を求められるので、許可する
+5. メニューバーのアイコン →「セットアップの確認…」で、LLM（Apple Intelligence か Ollama）が使えるかを確かめる
+
+新しい版に入れ替えても、画面収録の許可はそのまま使える（同じ証明書で署名しているため）。
+
+### ソースからビルドする
 
 ```sh
-# 初回だけ：署名用の証明書を作る（パスワードを聞かれる）
-scripts/create-signing-cert.sh
+git clone https://github.com/ManatoNhan/maskshot.git
+cd maskshot
+./install.sh
+```
 
-# ビルドして ~/Applications に入れて起動
-scripts/build-app.sh --install
+`install.sh` は、Command Line Tools がなければインストールの画面を出し（終わったらもう一度実行する）、署名用の証明書がなければ作って（キーチェーンのパスワードを聞かれる）、ビルドして `~/Applications` に入れて起動する。Xcode は不要。
 
-# ユニットテスト
-swift test
+個別に実行する場合：
+
+```sh
+scripts/create-signing-cert.sh    # 初回だけ：署名用の証明書を作る
+scripts/build-app.sh --install    # ビルドして ~/Applications に入れて起動
+swift test                        # ユニットテスト
 ```
 
 証明書がない状態でビルドするとアドホック署名になり、ビルドのたびに「画面収録」の許可を入れ直すことになる。
