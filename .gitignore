@@ -7,3 +7,6 @@ build/
 sample_images/predictions*/
 sample_images/*.log
 sample_images/results/*.txt
+
+# 作業用の引き継ぎメモ（公開しない）
+docs/handover_*.md

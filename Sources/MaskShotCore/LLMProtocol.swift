@@ -117,13 +117,45 @@ public enum LLMProtocol {
         return department.firstMatch(in: t, range: r) != nil && corporate.firstMatch(in: t, range: r) == nil
     }
 
+    /// 人名・社名として返されても隠さない語（表のステータス、敬称、よく知られた製品・サービス名）。
+    /// 小さいモデルは顧客一覧のステータス列などを人名として返すことがある
+    static let commonWords: Set<String> = Set([
+        // ステータス・区分
+        "商談中", "契約済", "契約済み", "失注", "見込み", "見込", "受注", "成約", "対応中", "未対応", "対応済", "対応済み", "完了",
+        "保留", "進行中", "未着手", "新規", "有効", "無効", "退会", "休会", "一般", "ゴールド", "シルバー", "ブロンズ", "プラチナ",
+        "プレミアム", "有料", "無料", "承認済", "承認済み", "未承認", "承認待ち", "下書き", "公開", "非公開", "送信済み", "未読", "既読",
+        // 敬称だけのもの
+        "様", "御中", "殿", "各位", "さん", "くん", "ちゃん", "先生",
+        // よく知られた製品・サービス名
+        "Google", "Google Workspace", "Gmail", "Google Drive", "Slack", "Microsoft", "Microsoft 365", "Office 365", "Teams",
+        "Microsoft Teams", "Outlook", "Zoom", "GitHub", "GitLab", "Notion", "Salesforce", "kintone", "Chatwork", "LINE", "LINE WORKS",
+        "Box", "Dropbox", "AWS", "Azure", "Jira", "Confluence", "Backlog", "Figma", "Apple", "iCloud", "macOS", "Windows",
+    ].map { $0.lowercased() })
+
+    static func isCommonWord(_ text: String) -> Bool {
+        commonWords.contains(text.trimmingCharacters(in: .whitespaces).lowercased())
+    }
+
+    /// 社名・人名の後ろに付いた敬称（「株式会社サンプル 御中」「山田様」）。敬称は隠さなくてよいので外す
+    private static let honorificSuffix = try! NSRegularExpression(pattern: "\\s*(?:御中|様|殿|各位)$")
+
+    static func removingHonorific(_ text: String) -> String {
+        let r = NSRange(text.startIndex..., in: text)
+        let stripped = honorificSuffix.stringByReplacingMatches(in: text, range: r, withTemplate: "")
+        return stripped.isEmpty ? text : stripped
+    }
+
     /// LLM の 1 件を OCR の行の中から探す。どの行にもなければ空（＝作り話として捨てる）
     public static func locate(_ item: LLMItem, in lines: [OCRLine], known: [Finding], dictionary: MaskDictionary) -> [Finding] {
-        let parts = item.text.split(separator: placeholder).map { $0.trimmingCharacters(in: .whitespaces) }
+        let parts = item.text.split(separator: placeholder).map {
+            let t = $0.trimmingCharacters(in: .whitespaces)
+            return item.category == .person || item.category == .organization ? removingHonorific(t) : t
+        }
         let wasSplit = parts.count > 1
         var result: [Finding] = []
         for part in parts where !part.isEmpty && !(wasSplit && part.count < 2) && part.contains(where: \.isLetter) {
             guard !dictionary.isNeverMasked(part, category: item.category) else { continue }
+            guard !((item.category == .person || item.category == .organization) && isCommonWord(part)) else { continue }
             // 「~/work/api」のようなファイルのパスは、人名・社名・住所ではない
             guard !(part.hasPrefix("~/") || part.hasPrefix("/") || part.hasPrefix("./")) else { continue }
             // 部署名だけのもの（「営業1課」「開発部」）は隠さない。会社名が付いていれば、会社名と一緒に隠す

@@ -147,6 +147,18 @@ private func lines(_ texts: [String]) -> [OCRLine] {
         }
     }
 
+    @Test func commonWordsAreNotMasked() {
+        let l = lines(["商談中 契約済 Slack Google Workspace", "株式会社サンプル 御中", "山田様"])
+        func found(_ t: String, _ c: CandidateCategory) -> [String] {
+            LLMProtocol.locate(LLMItem(text: t, category: c, confidence: .high), in: l, known: [], dictionary: MaskDictionary()).map(\.text)
+        }
+        for t in ["商談中", "契約済", "Slack", "Google Workspace", "御中"] {
+            #expect(found(t, .person).isEmpty && found(t, .organization).isEmpty, "\(t)")
+        }
+        #expect(found("株式会社サンプル 御中", .organization) == ["株式会社サンプル"])
+        #expect(found("山田様", .person) == ["山田"])
+    }
+
     @Test func pathsAreNotNames() {
         let l = lines(["~/work/api $ git log", "cd /var/log/app"])
         for t in ["~/work/api", "/var/log/app"] {

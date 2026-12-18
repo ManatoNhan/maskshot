@@ -112,6 +112,40 @@ final class GlyphAligner {
         return result
     }
 
+    /// 行の矩形を、上下に続いている文字の画素まで広げる。
+    /// Vision の行の矩形は、ときどき文字より低く（行の高さ 19px に 13px など）返り、そのままでは文字の上下が見えてしまう
+    func verticallyFitted(_ box: CGRect) -> CGRect {
+        let x0 = max(0, Int(box.minX)), x1 = min(width, Int(box.maxX.rounded(.up)))
+        let y0 = max(0, Int(box.minY)), y1 = min(height, Int(box.maxY.rounded(.up)))
+        guard x1 - x0 > 2, y1 - y0 > 2 else { return box }
+        // 背景色：行の中でいちばん多い色に近い、各色の中央値
+        var background = [Int](repeating: 0, count: 3)
+        for channel in 0..<3 {
+            var values: [UInt8] = []
+            values.reserveCapacity((x1 - x0) * (y1 - y0))
+            for y in y0..<y1 { for x in x0..<x1 { values.append(pixels[(y * width + x) * 4 + channel]) } }
+            values.sort()
+            background[channel] = Int(values[values.count / 2])
+        }
+        func hasInk(_ y: Int) -> Bool {
+            var count = 0
+            for x in x0..<x1 {
+                let i = (y * width + x) * 4
+                if (0..<3).contains(where: { abs(Int(pixels[i + $0]) - background[$0]) > 48 }) {
+                    count += 1
+                    if count >= 2 { return true }
+                }
+            }
+            return false
+        }
+        let reach = max(2, (y1 - y0) / 2)
+        var top = y0, bottom = y1
+        while top > max(0, y0 - reach), hasInk(top - 1) { top -= 1 }
+        while bottom < min(height, y1 + reach), hasInk(bottom) { bottom += 1 }
+        let minY = min(box.minY, CGFloat(top)), maxY = max(box.maxY, CGFloat(bottom))
+        return CGRect(x: box.minX, y: minY, width: box.width, height: maxY - minY)
+    }
+
     // MARK: - 割り当て
 
     /// 文字ごとの矩形（`Array(text)` と同じ並び、空白は nil）。自信がなければ nil を返す

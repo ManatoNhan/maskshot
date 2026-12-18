@@ -159,6 +159,15 @@ import Testing
         #expect(layers.first?.candidate?.isAdopted == true)
     }
 
+    @Test func shortCharacterBoxesUseLineHeight() {
+        // 文字ごとの位置が行より低く返っても、上下は行全体を覆う
+        let boxes: [CGRect?] = (0..<3).map { CGRect(x: 10 + CGFloat($0) * 10, y: 14, width: 9, height: 8) }
+        let l = OCRLine(id: 0, text: "松本蓮", box: CGRect(x: 10, y: 10, width: 30, height: 14), charBoxes: boxes)
+        let findings = [RegexDetector.Finding(lineID: 0, range: 0..<3, text: "松本蓮", category: .person)]
+        let layers = CandidateBuilder.build(findings: findings, lines: [l], imageSize: CGSize(width: 200, height: 100))
+        #expect(layers.first?.rect == CGRect(x: 8, y: 8, width: 33, height: 18))
+    }
+
     @Test func fallsBackToWholeLine() {
         let l = OCRLine(id: 0, text: "abc", box: CGRect(x: 10, y: 10, width: 30, height: 14), charBoxes: [nil, nil, nil])
         let findings = [RegexDetector.Finding(lineID: 0, range: 1..<2, text: "b", category: .custom)]

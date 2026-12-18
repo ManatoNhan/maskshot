@@ -52,6 +52,10 @@ enum LabeledSecret {
                 let matches = label.regex.matches(in: line.text, range: NSRange(line.text.startIndex..., in: line.text))
                 for match in matches {
                     guard let r = line.text.characterRange(from: match.range) else { continue }
+                    // シェルのコマンド（「% pwd」「$ pass show」）は見出しではない
+                    if label.isEnglish, String(chars[..<r.lowerBound]).range(of: "(?:^|\\s)[%$❯➜]\\s+$", options: .regularExpression) != nil {
+                        continue
+                    }
                     let (separator, start) = separator(after: r.upperBound, in: chars)
                     if start < chars.count {
                         if let separator, let (range, confidence) = inlineValue(chars, from: start, separator: separator, label: label) {

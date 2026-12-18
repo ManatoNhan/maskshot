@@ -26,7 +26,10 @@ public struct OCRLine: Equatable, Sendable {
         let boxes = charBoxes[lower..<upper].compactMap { $0 }
         guard var union = boxes.first else { return nil }
         for b in boxes.dropFirst() { union = union.union(b) }
-        return union
+        // 文字ごとの位置は、上下が実際の文字より小さく返ることがある（行の高さ 19px に 13px など）。
+        // 上下は行全体に合わせ、文字の上下がはみ出さないようにする
+        let top = min(union.minY, box.minY), bottom = max(union.maxY, box.maxY)
+        return CGRect(x: union.minX, y: top, width: union.width, height: bottom - top)
     }
 
     public func translated(by d: CGVector) -> OCRLine {

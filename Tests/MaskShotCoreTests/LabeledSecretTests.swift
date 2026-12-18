@@ -38,6 +38,12 @@ private func show(_ lines: [OCRLine], _ categories: Set<CandidateCategory>) -> [
         #expect(secrets([text]) == [expected])
     }
 
+    @Test func shellCommandIsNotALabel() {
+        #expect(secrets(["% pwd", "/Users/dev/projects/crm-sync"]).isEmpty)
+        #expect(secrets(["dev@mac app $ pwd", "/Users/dev/app"]).isEmpty)
+        #expect(secrets(["PWD:", "hogehoge"]) == ["1:hogehoge"])
+    }
+
     @Test(arguments: [
         "パスワードを入力してください", "パスワードは8文字以上で設定してください", "パスワードを忘れた方はこちら", "パスワード：別途お送りします",
         "パスワード: ●●●●●●", "Password: ********", "Password reset", "Forgot password?", "Token expired", "bypass: enabled", "pass: 12",

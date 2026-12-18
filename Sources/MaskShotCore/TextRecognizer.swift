@@ -226,7 +226,8 @@ public enum TextRecognizer {
                 let box = try? candidate.boundingBox(for: i..<text.index(after: i))
                 charBoxes.append(box.map { toPixels($0.boundingBox) })
             }
-            let box = toPixels(observation.boundingBox)
+            let ocrBox = toPixels(observation.boundingBox)
+            let box = aligner?.verticallyFitted(ocrBox) ?? ocrBox
             let aligned = aligner?.align(text: text, box: box, charBoxes: charBoxes)
             lines.append(OCRLine(id: index, text: text, box: box, charBoxes: aligned ?? charBoxes.map {
                 // 位置を確かめられなかった行は、ずれていても文字が見えないよう横に広げる
