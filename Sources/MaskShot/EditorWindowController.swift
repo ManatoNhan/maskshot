@@ -922,9 +922,12 @@ extension EditorWindowController {
                                         color: .red, lineWidth: 3 * ppp)),
         ]
         if ProcessInfo.processInfo.environment["MASKSHOT_DEBUG_LABELS"] != nil { settings.labelsMasks = true }
-        model.perform("debug") { $0.layers.append(contentsOf: layers) }
-        // 候補を 1 件だけ除外して、表示の違いを見る
-        if let first = model.state.layers.first(where: { $0.candidate != nil }) { canvas.toggleCandidate(first.id) }
+        // MASKSHOT_DEBUG_CLEAN を付けると、注釈を足さず候補もそのままにする（紹介用のサンプル画像を作るとき）
+        if ProcessInfo.processInfo.environment["MASKSHOT_DEBUG_CLEAN"] == nil {
+            model.perform("debug") { $0.layers.append(contentsOf: layers) }
+            // 候補を 1 件だけ除外して、表示の違いを見る
+            if let first = model.state.layers.first(where: { $0.candidate != nil }) { canvas.toggleCandidate(first.id) }
+        }
         canvas.select(nil)
         canvas.tool = .select
         window?.appearance = NSAppearance(named: .aqua)
