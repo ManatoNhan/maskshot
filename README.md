@@ -165,17 +165,17 @@ scripts/evaluate.sh dataset --dataset sample_images/dataset --out sample_images/
 python3 scripts/score_ink.py sample_images sample_images/predictions_v2/qwen3.6-27b_nodict --no-dictionary --exclude 24_long_member_list
 ```
 
-- `--apple` は Apple の端末内モデル（Foundation Models、macOS 26 以降・Apple Intelligence が必要）。評価用で、アプリにはまだ入れていない
+- `--apple` は Apple の端末内モデル（Foundation Models、macOS 26 以降・Apple Intelligence が必要）
 - `score_ink.py` は、正解の矩形の中の文字の画素を 98% 以上覆えば検出とする（画像セットの `score.py` は行の高さの矩形の 98% を求めるため、文字にぴったりのマスクは上下の余白で落ちる）
 
-| モデル（辞書なし・24 を除く） | 初見 | 直した後 | 誤検出 | LLM 平均 |
-| --- | --- | --- | --- | --- |
-| qwen3.6:27b | 91% | 98% | 2 | 約 11 秒 |
-| qwen3:8b | 90% | 93% | 3 | 約 7 秒 |
-| qwen3:4b | 88% | 93% | 35 | 約 6 秒 |
-| Apple Intelligence（端末内） | 87% | 90% | 11 | 約 4 秒 |
+| モデル（辞書なし） | 初見（24 を除く） | 直した後（24 を除く） | 直した後（全 25 枚） | 誤検出（475 件中） | LLM 平均 |
+| --- | --- | --- | --- | --- | --- |
+| qwen3.6:27b | 91% | 98% | 99%（641/648） | 1 | 約 11 秒 |
+| qwen3:8b | 90% | 93% | 96%（623/648） | 3 | 約 8 秒 |
+| Apple Intelligence（端末内） | 87% | 90% | 95%（618/648） | 0 | 約 4.5 秒 |
+| qwen3:4b（12/17 の版） | 88% | 93% | 97%（626/648） | 35 | 約 6 秒 |
 
-「直した後」は、見落としを見て規則・指示文を直し、部署名を隠さないようにした後の数字（初見ではない）。
+「直した後」は、見落としを見て規則・指示文を直し、部署名を隠さないようにし、OCR の切れ目での読み違いと「隠さない語」を直した後の数字（初見ではない）。
 
 ## Apple Intelligence（端末内）での判定（2026-12-17）
 

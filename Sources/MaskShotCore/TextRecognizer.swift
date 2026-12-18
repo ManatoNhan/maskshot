@@ -183,7 +183,12 @@ public enum TextRecognizer {
             func back(_ b: CGRect) -> CGRect {
                 CGRect(x: rect.minX + b.minX / scale, y: rect.minY + b.minY / scale, width: b.width / scale, height: b.height / scale)
             }
-            return try recognizeWhole(tile).map {
+            // 切れ目に触れている行は、文字の上か下が切れている。切り方を重ねてあるので、隣の切れ端で全体が読める
+            let cutTop = rect.minY > 0, cutBottom = rect.maxY < CGFloat(image.height)
+            let edge = CGFloat(tile.height) - 1
+            return try recognizeWhole(tile).filter {
+                !(cutTop && $0.box.minY <= 1) && !(cutBottom && $0.box.maxY >= edge)
+            }.map {
                 OCRLine(id: $0.id, text: $0.text, box: back($0.box), charBoxes: $0.charBoxes.map { $0.map(back) },
                         confidence: $0.confidence)
             }
