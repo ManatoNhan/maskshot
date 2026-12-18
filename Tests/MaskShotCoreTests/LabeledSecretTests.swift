@@ -42,6 +42,9 @@ private func show(_ lines: [OCRLine], _ categories: Set<CandidateCategory>) -> [
         #expect(secrets(["% pwd", "/Users/dev/projects/crm-sync"]).isEmpty)
         #expect(secrets(["dev@mac app $ pwd", "/Users/dev/app"]).isEmpty)
         #expect(secrets(["PWD:", "hogehoge"]) == ["1:hogehoge"])
+        // 空白で区切った普通の語は、キーの値ではない
+        #expect(secrets(["自己署名証明書の秘密鍵：「MaskShot Local Signing」の鍵"]).isEmpty)
+        #expect(secrets(["APIキー: sk-abc123def456"]) == ["0:sk-abc123def456"])
     }
 
     @Test(arguments: [

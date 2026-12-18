@@ -143,6 +143,9 @@ enum LabeledSecret {
         let common = commonWords.contains(String(value).lowercased())
         if separator == .explicit {
             if label.isWeak, value.count < 4 { return nil }
+            // キーやトークンに空白は入らない。文字だけの語が空白で並ぶものは、名前や説明（「秘密鍵：MaskShot Local Signing の鍵」）
+            if label.category == .apiKey, value.contains(where: \.isWhitespace),
+               value.split(whereSeparator: \.isWhitespace).allSatisfy({ $0.allSatisfy(\.isLetter) }) { return nil }
             return (range, common || value.count < 4 ? .low : .high)
         }
         guard value.count >= 4, !common else { return nil }

@@ -130,6 +130,7 @@ public enum LLMProtocol {
         "Google", "Google Workspace", "Gmail", "Google Drive", "Slack", "Microsoft", "Microsoft 365", "Office 365", "Teams",
         "Microsoft Teams", "Outlook", "Zoom", "GitHub", "GitLab", "Notion", "Salesforce", "kintone", "Chatwork", "LINE", "LINE WORKS",
         "Box", "Dropbox", "AWS", "Azure", "Jira", "Confluence", "Backlog", "Figma", "Apple", "iCloud", "macOS", "Windows",
+        "MaskShot", "Apple Intelligence", "Ollama", "ChatGPT", "Claude", "Gemini", "Xcode",
     ].map { $0.lowercased() })
 
     static func isCommonWord(_ text: String) -> Bool {
